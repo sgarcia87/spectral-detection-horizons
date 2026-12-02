@@ -1,6 +1,6 @@
 # Finite spectral observability and detection horizons
 
-**Working manuscript v0.1 · repository snapshot v0.1.1 · 2 December 2026 · not peer reviewed**
+**Working manuscript v0.1 · repository snapshot v0.1.2 · 2 December 2026 · not peer reviewed**
 
 [Read the paper (PDF)](paper/article.pdf) · [LaTeX source](paper/article.tex) · [Claims and audit status](docs/CLAIMS.md) · [Reproduction guide](docs/REPRODUCE.md)
 
@@ -19,7 +19,7 @@ For fixed target height γ > 0 and radial deviation δ, let N*(γ,δ) be the sma
 
 ## New audited supplement: continuous and fractal spectra
 
-[Read the supplementary result and audit ledger](docs/FRACTAL_SUPPLEMENT.md), covering continuous/power-weight laws, gap and hard-edge regimes, balanced Julia, Cantor intrinsic scaling and moving-target crossover. The original paper v0.1 is unchanged. The Cantor degree–Green relation, singular log-periodic horizon profile and weighted Julia extension remain open or pending their own audit as specified there.
+[Read the supplementary result and audit ledger](docs/FRACTAL_SUPPLEMENT.md), covering continuous/power-weight laws, gap and hard-edge regimes, balanced Julia, Cantor intrinsic scaling and moving-target crossover. The original paper v0.1 is unchanged. The weighted Julia endpoint law for strictly positive stationary Markov and Bernoulli measures has now received its independent AI-assisted audit. The Cantor degree–Green relation, the singular log-periodic limiting profile and extension to non-endpoint periodic Julia targets remain open as specified there.
 
 ## Scope
 
@@ -28,8 +28,8 @@ This is not a proof of RH. It is not a method for certifying the location of unk
 ## Layout
 
 - `paper/`: self-contained working manuscript in LaTeX and compiled PDF.
-- `archive/pilots/`: nine original, unchanged research ZIPs; the eight-pilot v0.1 map is supplemented by the new Cantor/transition archive.
-- `archive/audits/`: eight original, unchanged independent AI-assisted audit ZIPs. Some archives contain earlier ones recursively for provenance; historical claims and precision errors remain in those originals.
+- `archive/pilots/`: ten original, unchanged research ZIPs; the eight-pilot v0.1 map is supplemented by the Cantor/transition and weighted Julia archives.
+- `archive/audits/`: nine original, unchanged independent AI-assisted audit ZIPs. Some archives contain earlier ones recursively for provenance; historical claims and precision errors remain in those originals.
 - `docs/`: claim ledger, reproducibility instructions and open questions.
 - `verify.py`: standard-library integrity checks for this snapshot and every original archive's direct manifest. Optional replay of the archived exact quartet test requires SymPy.
 - `CITATION.cff`: provisional working-manuscript metadata.

@@ -28,3 +28,7 @@ The archived programs that compute high-dimensional Christoffel estimates use a 
 ## Repository snapshot v0.1.1
 
 The three added original ZIPs are mapped in [FRACTAL_SUPPLEMENT.md](FRACTAL_SUPPLEMENT.md). The root verification procedure is unchanged. The PDF remains the original v0.1.
+
+## Weighted Julia (snapshot v0.1.2)
+
+`archive/pilots/AIv1_Julia_masas_ponderadas.zip` contains Theorem W, `verify.py`, `results.json`, `run.log` and the retained prior ZIPs. Its direct audit is `archive/audits/auditoria_masas_ponderadas.zip`. Extract separately; audit modules `pesos_indep.py`, `coincidencia.py`, `periodo_min.py` import other supplied modules. Read LEEME and scripts first, run in a disposable directory with NumPy/SciPy and single-threaded BLAS as needed. Large degree and discretization calculations may be expensive. The audit's archived pilot replay matches the original JSON and log byte for byte; the current documentation revision checks this fact and manifests rather than re-running every computation.

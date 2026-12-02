@@ -9,4 +9,8 @@
 
 ## Subsequent continuous and fractal work
 
-See [FRACTAL_SUPPLEMENT.md](FRACTAL_SUPPLEMENT.md) for audited model-specific results, the unresolved Cantor Christoffel/Green estimate, and the weighted Julia draft awaiting audit.
+See [FRACTAL_SUPPLEMENT.md](FRACTAL_SUPPLEMENT.md) for audited model-specific results, the unresolved Cantor Christoffel/Green estimate, and the now-audited weighted Julia endpoint theorem.
+
+- Extend the selector proof and finite-offset witness to non-endpoint periodic points; the 2-cycle has numerical support only.
+- Establish convergence and nonconstancy/minimal period of the normalized degree profile for singular Julia. Finite octave scans are not a proof.
+- Distinguish the inverse problem (recovering support or weights from observed horizons) from the established forward laws. A single exponent determines only the combination (2+d)/eta; finite threshold coincidences do not establish non-identifiability from the entire response.
