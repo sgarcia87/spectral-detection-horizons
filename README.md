@@ -1,6 +1,6 @@
 # Finite spectral observability and detection horizons
 
-**Working manuscript v0.1 · repository snapshot v0.1.3 · 2 December 2026 · not peer reviewed**
+**Working manuscript v0.1 · repository snapshot v0.1.4 · 2 December 2026 · not peer reviewed**
 
 [Read the paper (PDF)](paper/article.pdf) · [LaTeX source](paper/article.tex) · [Claims and audit status](docs/CLAIMS.md) · [Reproduction guide](docs/REPRODUCE.md)
 
@@ -19,7 +19,11 @@ For fixed target height γ > 0 and radial deviation δ, let N*(γ,δ) be the sma
 
 ## New audited supplement: continuous and fractal spectra
 
-[Read the supplementary result and audit ledger](docs/FRACTAL_SUPPLEMENT.md), covering continuous/power-weight laws, gap and hard-edge regimes, balanced Julia, Cantor intrinsic scaling and moving-target crossover. The original paper v0.1 is unchanged. The weighted Julia endpoint law for strictly positive stationary Markov and Bernoulli measures has now received its independent AI-assisted audit. The orbit-following extension (Theorem P) to arbitrary periodic Julia targets with strictly positive stationary Markov weights is now independently AI-audited, including the Green–Christoffel comparison and the finite-offset horizon order. Theorem R supplies the continuous periodic radial profile at the balanced positive endpoint for c>3+sqrt(3), with exact minimum log-degree period log 2 certified for c=6 and c=20. The classical middle-third Cantor comparison, extension of the profile theorem below that threshold in the audited record, and weighted profiles remain open; see the supplement.
+[Read the supplementary result and audit ledger](docs/FRACTAL_SUPPLEMENT.md), covering continuous/power-weight laws, gap and hard-edge regimes, balanced Julia, Cantor intrinsic scaling and moving-target crossover. The original paper v0.1 is unchanged. The weighted Julia endpoint law for strictly positive stationary Markov and Bernoulli measures has now received its independent AI-assisted audit. The orbit-following extension (Theorem P) to arbitrary periodic Julia targets with strictly positive stationary Markov weights is now independently AI-audited, including the Green–Christoffel comparison and the finite-offset horizon order. Theorem R supplies the continuous periodic radial profile at the balanced positive endpoint for all c≥3 (the subsequent audited estimates also cover c>45/16 as specified in the supplement), with exact minimum log-degree period log 2 certified for c=6 and c=20. The joint finite-offset asymptotic yields distinct normalized horizon subsequential limits. The classical middle-third Cantor comparison, sharp regularity, and weighted profiles remain open; see the supplement.
+
+## Audited arithmetic supplement
+
+[Prime-based Toeplitz observers and compensated Fejér windows](docs/ARITHMETIC_SUPPLEMENT.md). The two arithmetic pilots and their independent AI-assisted audit provide finite interval-certified examples without assuming RH, an explicit negative control for uncompensated truncation, and a Fejér positivity criterion equivalent to RH. Positivity at unbounded window scales is not established. The quartet detection bound is conditional on a positive background, and the fitted exponent is not a matching lower-bound theorem. No new proof of RH is claimed.
 
 ## Scope
 
@@ -28,8 +32,8 @@ This is not a proof of RH. It is not a method for certifying the location of unk
 ## Layout
 
 - `paper/`: self-contained working manuscript in LaTeX and compiled PDF.
-- `archive/pilots/`: eleven original, unchanged mathematical research ZIPs; the original eight-pilot map is supplemented by Cantor/transition, weighted Julia and periodic/renormalization archives.
-- `archive/audits/`: ten original, unchanged independent AI-assisted audit ZIPs. Some archives contain earlier ones recursively for provenance; historical claims and precision errors remain in those originals.
+- `archive/pilots/`: twelve direct original, unchanged mathematical research ZIPs; the latest compensated-window ZIP retains the arithmetic-observer and threshold-removal Julia pilots byte for byte as nested ZIPs.
+- `archive/audits/`: twelve original, unchanged independent AI-assisted audit ZIPs. Some archives contain earlier ones recursively for provenance; historical claims and precision errors remain in those originals.
 - `docs/`: claim ledger, reproducibility instructions and open questions.
 - `verify.py`: standard-library integrity checks for this snapshot and every original archive's direct manifest. Optional replay of the archived exact quartet test requires SymPy.
 - `CITATION.cff`: provisional working-manuscript metadata.

@@ -12,6 +12,10 @@
 See [FRACTAL_SUPPLEMENT.md](FRACTAL_SUPPLEMENT.md) for audited model-specific results, the unresolved Cantor Christoffel/Green estimate, and the audited weighted Julia endpoint and general periodic-target theorems.
 
 - Theorem P now closes the order law and Green–Christoffel comparison for periodic weighted Julia. The classical Cantor Christoffel/Green comparison is still open.
-- In the audited record, Theorem R closes continuous degree renormalization for balanced positive Julia endpoints with c>3+sqrt(3), and certifies minimum log-period log 2 for c=6,20. Establish extension below the threshold, regularity/corners and global amplitude bounds; weighted or arbitrary periodic-target profiles remain open.
-- Transfer the radial profile to actual finite-offset horizons without unjustified exchange of limits. Prove strictness/inversion where needed. Subsequent new derivations are not incorporated before their own audit.
+- The audited threshold-removal extension of R covers c≥3 (the audit also identifies c>45/16 as sufficient). Establish R3′ for 2<c<45/16, nonconstancy outside c=6,20, exact extrema, sharp regularity/non-Lipschitz behavior and weighted or arbitrary periodic-target profiles.
+- J1 gives an audited joint finite-offset asymptotic and distinct subsequential limits at c=6,20. A continuous periodic inverse for all phases, its minimal period and exact amplitude are not established.
 - Distinguish the inverse problem (recovering support or weights from observed horizons) from the established forward laws. A single exponent determines only the combination (2+d)/eta; finite threshold coincidences do not establish non-identifiability from the entire response.
+
+## Arithmetic observers and Fejér windows
+
+See [ARITHMETIC_SUPPLEMENT.md](ARITHMETIC_SUPPLEMENT.md). The finite arithmetic certificates do not establish RH. The main open arithmetic inequality is positivity of D_R(t) for every t along an unbounded sequence of R, without assuming RH. A structural cancellation estimate is required; simply increasing precision or the window size is not a proof. A matching lower bound for the artificial-quartet window horizon, uniformity in height, and the atomic-target case remain open. R=3 is positive on the tested mesh but lacks a global interval certificate.
