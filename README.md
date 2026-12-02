@@ -1,2 +1,40 @@
-# spectral-detection-horizons
-Finite spectral observability, Toeplitz positivity, detection horizons for off-critical Riemann zeta zeros, and discrete orthogonal polynomials.
+# Finite spectral observability and detection horizons
+
+**Working manuscript v0.1 · 2 December 2026 · not peer reviewed**
+
+[Read the paper (PDF)](paper/article.pdf) · [LaTeX source](paper/article.tex) · [Claims and audit status](docs/CLAIMS.md) · [Reproduction guide](docs/REPRODUCE.md)
+
+How many consecutive Toeplitz moments are required to distinguish a positive spectral background from one with an artificially added symmetric off-critical zero quartet? This project studies the radial detection threshold, its dependence on the background spectrum, and asymptotic laws in a discrete model motivated by the Riemann xi-function.
+
+## Main results
+
+For fixed target height γ > 0 and radial deviation δ, let N*(γ,δ) be the smallest matrix dimension at which the positive-background moment matrix plus the quartet update ceases to be positive definite. The background is assumed positive; for the genuine xi-function, RH is an explicit hypothesis. The quartet is artificial, not a purported genuine off-line zero.
+
+- Rank-four update: inertia (2,2,N−4) off the line; positive semidefinite rank two on the line (N ≥ 4).
+- Radial threshold: δ² t* → K_N = 1/(2h³M_N), where h = (γ²+1/4)⁻¹ and M_N is a constrained derivative-evaluation maximum.
+- Under zeta-type counting and separated-node hypotheses, log K_N = −2N log N + 2N log log N + O_γ(N). The finite-deviation horizon is N* = L/(log L − 2 log log L + O_γ(1)), with L = log(1/|δ|). The proof handles finite δ directly, not by exchanging the two limits.
+- The normalized leading constant reduces to the monic norms of a single compact discrete measure. For smooth logarithmic-density models its value is e/4, after dividing the height-dependent constant by sqrt(γ²+1/4). The equispaced control has a different normalization and constant e/2.
+- Under RH, the corresponding normalized limsup for the xi background is at most e/4 at a fixed non-atomic target. Equality is proved under the stated extra gap hypothesis, not under RH alone.
+- Smooth models with doubled or extremely close simple nodes give e/8 even with the same leading counting law. Thus density and simplicity alone are insufficient in the general class.
+
+## Scope
+
+This is not a proof of RH. It is not a method for certifying the location of unknown genuine zeros from finitely many moments. The results are conditional where indicated, do not claim uniformity in height, and do not establish an arithmetic, gravitational or physical interpretation. The analytical formulas are distinguished from the numerical experiments, which are not interval-certified. The latest statistical-gap extension is preserved as pending review, not promoted to a theorem in the manuscript. Human expert review and a complete bibliographic-priority search remain necessary.
+
+## Layout
+
+- `paper/`: self-contained working manuscript in LaTeX and compiled PDF.
+- `archive/pilots/`: eight original, unchanged research ZIPs, in the order listed in the reproduction guide.
+- `archive/audits/`: six original, unchanged independent AI-assisted audit ZIPs. Some archives contain earlier ones recursively for provenance; historical claims and precision errors remain in those originals.
+- `docs/`: claim ledger, reproducibility instructions and open questions.
+- `verify.py`: standard-library integrity checks for this snapshot and every original archive's direct manifest. Optional replay of the archived exact quartet test requires SymPy.
+- `CITATION.cff`: provisional working-manuscript metadata.
+
+```sh
+python verify.py
+# optional exact finite check (requires sympy)
+python verify.py --replay-rank
+cd paper && latexmk -pdf article.tex
+```
+
+Research direction: Sergi Garcia Mecinas. Mathematical derivations, computations, drafting and cross-checks assisted by ChatGPT and Claude. Independent AI-assisted audits do not constitute human peer review. No license has been selected; no priority or publication claim is implied. The draft keeps earlier AIv1 work on graph zeta functions, homometry and prescribed cosmological models separate.

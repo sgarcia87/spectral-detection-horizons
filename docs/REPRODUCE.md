@@ -1,0 +1,26 @@
+# Reproduction guide
+
+## Verify and build
+
+At the repository root run `python verify.py`. It checks the SHA256SUMS of the consolidated tree and all direct original ZIP manifests. Original ZIPs remain byte-identical to the supplied attachments. It does not rerun mathematical proofs, recompute zeros, or certify numerical accuracy. The optional `python verify.py --replay-rank` executes the archived `exact.py` in a temporary directory after verifying integrity and requires SymPy. Read historical scripts before executing; they are research scripts and some write their result files or assume local data paths.
+
+To rebuild the 10-page PDF: `cd paper && latexmk -pdf article.tex` (LaTeX distribution with amsmath, amsthm, geometry, microtype, booktabs, lmodern and hyperref). Alternatively run pdflatex twice. The included PDF was built and its page layout inspected during consolidation.
+
+## Chronological source map
+
+Extract each ZIP into its own temporary directory. Most pilot scripts expect the other members of their own ZIP in the current working directory. Many numerical replays use NumPy, SciPy, mpmath or SymPy; use the standard-library-only verifier first. Do not expect bytewise numerical agreement across different BLAS or floating-point environments. Use `OPENBLAS_NUM_THREADS=1` for the archived numerical protocols. The audit ZIPs with a top-level directory have their manifests and scripts inside that directory.
+
+| Pilot ZIP under archive/pilots (prefix AIv1_Riemann_) | Main local script(s) | Audit ZIP under archive/audits |
+|---|---|---|
+| nucleo_Gram.zip | verify.py (Cauchy quadratures) | auditoria_riemann_nucleo_gram.zip (independent moments and horizons) |
+| horizonte_radial.zip | exact.py, verify.py | auditoria_horizonte_radial.zip |
+| horizonte_variacional.zip | verify.py | auditoria_horizonte_variacional.zip (independent LDL, dual certificates) |
+| horizonte_segundo_orden.zip | verify.py | auditoria_segundo_orden.zip (port_gpt.py, christoffel.py) |
+| constante_limite.zip | verify.py | auditoria_modelos_suaves.zip also audits this intermediate package |
+| constante_modelos_suaves.zip | verify.py | auditoria_modelos_suaves.zip (monicas.py) |
+| transferencia_constante.zip | verify.py | auditoria_transferencia.zip (raices.py, monicas.py) |
+| localizacion_y_separacion.zip | verify.py | pending independent audit |
+
+The original README or LEEME in every ZIP gives derivation, exact run parameters, data and limitations. The historical Stieltjes/Taylor calculations are much slower than finite algebraic smoke tests and should not be run in place over the original results. Some older ZIPs contain nested copies of predecessor ZIPs; the duplication is intentional and keeps their original bytes and SHA manifests. Some historical notes mention unavailable external local files; in particular `ceros3000.py` refers to an external historical control path, so the archived ordinate data are included and the original full recalculation is not guaranteed by this consolidation.
+
+The archived programs that compute high-dimensional Christoffel estimates use a mixture of approximate zero data, quantile tails and quadrature; no rigorous interval certificates are asserted. The new manuscript uses these as numerical illustrations only. Results of the optional exact rank replay do not verify infinite-dimensional results.

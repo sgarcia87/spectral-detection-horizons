@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you refer to this working manuscript, please cite this provisional version."
+title: "Finite spectral observability: detection horizons for off-critical zeros of the Riemann zeta function"
+authors:
+  - family-names: "Garcia Mecinas"
+    given-names: "Sergi"
+version: "0.1"
+date-released: 2026-12-02
+type: article
+abstract: "Working manuscript on positive spectral backgrounds, symmetric quartet perturbations, finite Toeplitz detection horizons and discrete orthogonal polynomials. Conditional results are not a proof of RH. AI-assisted research and cross-checks; not peer reviewed."
+keywords:
+  - spectral observability
+  - Toeplitz matrices
+  - Riemann zeta function
+  - orthogonal polynomials
