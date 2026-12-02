@@ -6,3 +6,7 @@
 4. Determine the leading-constant behavior at a target coinciding with a background atom, and uniform joint limits as γ grows and δ shrinks. The fixed-height results do not settle either regime.
 5. Classify detection laws for other backgrounds, including continuous measures and other discrete accumulation rates. Do not extend the zeta-density result without proving the appropriate count, spacing, weight and interpolation hypotheses.
 6. Obtain human expert review and conduct a full priority assessment, especially on moment-matrix criteria, low-rank perturbations and discrete Christoffel asymptotics. Formalize the elementary finite lemmas first. Do not present this as a proof of RH.
+
+## Subsequent continuous and fractal work
+
+See [FRACTAL_SUPPLEMENT.md](FRACTAL_SUPPLEMENT.md) for audited model-specific results, the unresolved Cantor Christoffel/Green estimate, and the weighted Julia draft awaiting audit.

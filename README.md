@@ -1,6 +1,6 @@
 # Finite spectral observability and detection horizons
 
-**Working manuscript v0.1 · 2 December 2026 · not peer reviewed**
+**Working manuscript v0.1 · repository snapshot v0.1.1 · 2 December 2026 · not peer reviewed**
 
 [Read the paper (PDF)](paper/article.pdf) · [LaTeX source](paper/article.tex) · [Claims and audit status](docs/CLAIMS.md) · [Reproduction guide](docs/REPRODUCE.md)
 
@@ -17,6 +17,10 @@ For fixed target height γ > 0 and radial deviation δ, let N*(γ,δ) be the sma
 - Under RH, the corresponding normalized limsup for the xi background is at most e/4 at a fixed non-atomic target. Equality is proved under the stated extra gap hypothesis, not under RH alone.
 - Smooth models with doubled or extremely close simple nodes give e/8 even with the same leading counting law. Thus density and simplicity alone are insufficient in the general class.
 
+## New audited supplement: continuous and fractal spectra
+
+[Read the supplementary result and audit ledger](docs/FRACTAL_SUPPLEMENT.md), covering continuous/power-weight laws, gap and hard-edge regimes, balanced Julia, Cantor intrinsic scaling and moving-target crossover. The original paper v0.1 is unchanged. The Cantor degree–Green relation, singular log-periodic horizon profile and weighted Julia extension remain open or pending their own audit as specified there.
+
 ## Scope
 
 This is not a proof of RH. It is not a method for certifying the location of unknown genuine zeros from finitely many moments. The results are conditional where indicated, do not claim uniformity in height, and do not establish an arithmetic, gravitational or physical interpretation. The analytical formulas are distinguished from the numerical experiments, which are not interval-certified. The latest statistical-gap extension is preserved as pending review, not promoted to a theorem in the manuscript. Human expert review and a complete bibliographic-priority search remain necessary.
@@ -24,8 +28,8 @@ This is not a proof of RH. It is not a method for certifying the location of unk
 ## Layout
 
 - `paper/`: self-contained working manuscript in LaTeX and compiled PDF.
-- `archive/pilots/`: eight original, unchanged research ZIPs, in the order listed in the reproduction guide.
-- `archive/audits/`: six original, unchanged independent AI-assisted audit ZIPs. Some archives contain earlier ones recursively for provenance; historical claims and precision errors remain in those originals.
+- `archive/pilots/`: nine original, unchanged research ZIPs; the eight-pilot v0.1 map is supplemented by the new Cantor/transition archive.
+- `archive/audits/`: eight original, unchanged independent AI-assisted audit ZIPs. Some archives contain earlier ones recursively for provenance; historical claims and precision errors remain in those originals.
 - `docs/`: claim ledger, reproducibility instructions and open questions.
 - `verify.py`: standard-library integrity checks for this snapshot and every original archive's direct manifest. Optional replay of the archived exact quartet test requires SymPy.
 - `CITATION.cff`: provisional working-manuscript metadata.

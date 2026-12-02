@@ -24,3 +24,7 @@ Extract each ZIP into its own temporary directory. Most pilot scripts expect the
 The original README or LEEME in every ZIP gives derivation, exact run parameters, data and limitations. The historical Stieltjes/Taylor calculations are much slower than finite algebraic smoke tests and should not be run in place over the original results. Some older ZIPs contain nested copies of predecessor ZIPs; the duplication is intentional and keeps their original bytes and SHA manifests. Some historical notes mention unavailable external local files; in particular `ceros3000.py` refers to an external historical control path, so the archived ordinate data are included and the original full recalculation is not guaranteed by this consolidation.
 
 The archived programs that compute high-dimensional Christoffel estimates use a mixture of approximate zero data, quantile tails and quadrature; no rigorous interval certificates are asserted. The new manuscript uses these as numerical illustrations only. Results of the optional exact rank replay do not verify infinite-dimensional results.
+
+## Repository snapshot v0.1.1
+
+The three added original ZIPs are mapped in [FRACTAL_SUPPLEMENT.md](FRACTAL_SUPPLEMENT.md). The root verification procedure is unchanged. The PDF remains the original v0.1.

@@ -30,3 +30,7 @@ All statuses describe the supplied working research and its archived AI-assisted
 ## Priority and publication
 
 Classical foundations are cited in the manuscript. A targeted search in this consolidation checked Lagarias, Li/Bombieri–Lagarias, Montgomery and discrete-polynomial equilibrium references; it is not an exhaustive MathSciNet/zbMATH or expert review. Related lines to examine include finite moment criteria for meromorphic functions, truncated moment problems, perturbations of indefinite moment matrices, discrete Christoffel asymptotics, and constrained equilibrium. The author should obtain specialist feedback and approve the license and publication version before making the repository public. No claim is made about the status of an external RH proof: the manuscript's conditional logic is independent of it.
+
+## Supplement v0.1.1
+
+The [new supplementary ledger](FRACTAL_SUPPLEMENT.md) records the continuous, fractal and transition branch separately. It does not revise the conditional claims of the paper v0.1.
