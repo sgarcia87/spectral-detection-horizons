@@ -9,8 +9,9 @@
 
 ## Subsequent continuous and fractal work
 
-See [FRACTAL_SUPPLEMENT.md](FRACTAL_SUPPLEMENT.md) for audited model-specific results, the unresolved Cantor Christoffel/Green estimate, and the now-audited weighted Julia endpoint theorem.
+See [FRACTAL_SUPPLEMENT.md](FRACTAL_SUPPLEMENT.md) for audited model-specific results, the unresolved Cantor Christoffel/Green estimate, and the audited weighted Julia endpoint and general periodic-target theorems.
 
-- Extend the selector proof and finite-offset witness to non-endpoint periodic points; the 2-cycle has numerical support only.
-- Establish convergence and nonconstancy/minimal period of the normalized degree profile for singular Julia. Finite octave scans are not a proof.
+- Theorem P now closes the order law and Green–Christoffel comparison for periodic weighted Julia. The classical Cantor Christoffel/Green comparison is still open.
+- In the audited record, Theorem R closes continuous degree renormalization for balanced positive Julia endpoints with c>3+sqrt(3), and certifies minimum log-period log 2 for c=6,20. Establish extension below the threshold, regularity/corners and global amplitude bounds; weighted or arbitrary periodic-target profiles remain open.
+- Transfer the radial profile to actual finite-offset horizons without unjustified exchange of limits. Prove strictness/inversion where needed. Subsequent new derivations are not incorporated before their own audit.
 - Distinguish the inverse problem (recovering support or weights from observed horizons) from the established forward laws. A single exponent determines only the combination (2+d)/eta; finite threshold coincidences do not establish non-identifiability from the entire response.

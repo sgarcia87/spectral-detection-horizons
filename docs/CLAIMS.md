@@ -36,3 +36,7 @@ Classical foundations are cited in the manuscript. A targeted search in this con
 The [new supplementary ledger](FRACTAL_SUPPLEMENT.md) records the continuous, fractal and transition branch separately. It does not revise the conditional claims of the paper v0.1.
 
 Theorem W for weighted Julia endpoints (fixed c≥3 and strictly positive stationary Markov probabilities) is now supported by the archived independent audit; see the [supplement](FRACTAL_SUPPLEMENT.md). The cycle extension and minimal log-periodic period remain conjectural/numerical. No result in manuscript v0.1 is changed.
+
+## Supplement v0.1.3
+
+The new independently AI-audited mathematics-only pilot closes Theorem P for periodic targets and the corresponding Green–Christoffel comparison in weighted Julia, and Theorem R for the balanced positive endpoint with c>3+sqrt(3). Its exact interval certificate gives minimum log-degree period log 2 for c=6,20. See [the updated supplement](FRACTAL_SUPPLEMENT.md) and original audit for scope. Historical pending labels above refer to the earlier snapshot. The classical Cantor comparison, full amplitude/extrema, dyadic one-sided derivatives, lower-c extension in the audited record, weighted profiles and actual horizon prefactor are not claimed here. The original paper remains v0.1.
