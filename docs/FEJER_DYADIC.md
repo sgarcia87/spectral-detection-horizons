@@ -1,6 +1,6 @@
 # Local dyadic prime criterion and explicit finite certificates
 
-**Repository supplement v0.1.5 · 3 December 2026.** Working research directed by Sergi Garcia Mecinas, with GPT-assisted derivations and independent Claude-assisted audits. The local criterion and the first finite certificate have been AI-audited. The new symmetric-tail extension awaits independent audit. No human peer review, Lean certification, priority claim, or independent proof of RH. The original paper v0.1 is unchanged.
+**Repository supplement v0.1.6 · 3 December 2026.** Working research directed by Sergi Garcia Mecinas, with GPT-assisted derivations and independent Claude-assisted audits. The local criterion and the first finite certificate have been AI-audited. The symmetric-tail extension has now also passed independent AI-assisted audit. No human peer review, Lean certification, priority claim, or independent proof of RH. The original paper v0.1 is unchanged.
 
 ## 1. Definitions and claim ledger
 
@@ -20,7 +20,7 @@ Only ordinary primes in X/2 < p < 2X occur; boundary weights vanish.
 | liminf B >= m=h^2/2-2Q(h)>0.11311527 | Conditional on RH; equality under RH plus linear independence of distinct positive ordinates |
 | B>0 on [2,758641] with unique minimum at X=3 | Integer interval certificate independently AI-audited |
 | B>0 up to about 1.86e19 | Claude's explicit-formula extension with floating-point prime-counting blocks; not an interval certificate |
-| B>0 on [2,338560000000000000000] | New proof with integer-bounded constants and published partial RH verification; independent audit pending |
+| B>0 on [2,338560000000000000000] | Proof with integer-bounded constants and published partial RH verification; independently AI-audited |
 | Signed-ramp transfer identity and its obstruction | Independently AI-audited; generalization clarified below |
 | Unconditional positivity for unbounded scales | Not established by this research |
 
@@ -89,9 +89,9 @@ Under RH, Schoenfeld's bound |theta(u)-u|<sqrt(u) log^2(u)/(8 pi) for u>=599 giv
 
 Indeed g vanishes at the ends, rises to h/y and then falls to zero, so its total variation is 2h/y and its integral is h^2/2. The support lower endpoint y/sqrt(2) is at least 599 when y>=871. The error terms decrease for y>=871 (log(sqrt(2)y)>4). The certificate bounds the right side at y=871 below by 0.00000379040291698, strictly positive. Use the exact interval for c, not the rounded 0.0656 in the first audit. Combining this tail with the finite check proves RH iff B(log X)>=0 for every X>=2.
 
-## 4. New symmetric extension — pending independent audit
+## 4. Symmetric extension — independently AI-audited
 
-The following proof and its constants were prepared after the second audit. They use no global RH assumption, no new large sieve and no computed zero ordinates. Published partial verification and explicit bounds are essential.
+The following proof and its constants were prepared after the second audit and subsequently reviewed in the third audit. They use no global RH assumption, no new large sieve and no computed zero ordinates. Published partial verification and explicit bounds are essential.
 
 Hadamard factorization of the even order-one function xi(1/2+z), grouping opposite zeros a=rho-1/2 and -a, gives its logarithmic derivative as the sum of 2z/(z^2-a^2) over pairs. The canonical products converge by sum |a|^-2<infinity; parity removes the linear exponential factor, and there is no zero at a=0. Laplace inversion (absolute convergence in Re z>1/2) yields Q(R)=sum_rho (cosh(aR)-1)/a^2. Therefore
 
@@ -127,7 +127,7 @@ For y>=871 the square loss is decreasing and the zero loss increasing. Each inte
 | 1000000000 | 10000000000 | 0.05121108 |
 | 10000000000 | 18400000000 | 0.00054762 |
 
-Together with the audited finite certificate, this gives the proposed range [2,338560000000000000000]. The integer lower bound for the extended part is 547626081800727120321 / 10^24, not the exact minimum. The endpoint is a safe chosen bound, not an optimal threshold. The high-zero term grows with X, so increasing the finite range does not resolve the all-scale criterion. The method is standard in spirit; no novelty claim.
+Together with the audited finite certificate, this gives the certified range [2,338560000000000000000]. The integer lower bound for the extended part is 547626081800727120321 / 10^24, not the exact minimum. The endpoint is a safe chosen bound, not an optimal threshold. The high-zero term grows with X, so increasing the finite range does not resolve the all-scale criterion. The method is standard in spirit; no novelty claim.
 
 ## 5. Divisibility, signed ramps and negative controls
 
@@ -157,9 +157,11 @@ for all sufficiently large X, by Lambda=mu_Mobius*log. It would imply positive B
 
 The two [local criterion](../archive/audit-notes/2026-12-03-fejer-local-diadica.md) and [finite certificate](../archive/audit-notes/2026-12-03-fejer-certificado.md) Claude reports are included verbatim; historical proposed thresholds, estimates and wording remain as originally supplied. In particular, the first report's crossing h≈0.4044 and apparent optimal relative margin h≈1.75 are numerical, not certified global thresholds. For each fixed h with certified m(h)>0, the analogous eventual criterion follows (for h>log 2, the finitely many prime translates crossing R=0 contribute an entire correction to the Laplace transform). The claim in the second report about 2469 approximate ordinates is a numerical consistency check, not by itself a rigorous completeness certificate. Its large-sieve extension used floating-point block sums with a safety margin; the new symmetric extension replaces that calculation, not retroactively certifies it.
 
-The original local pilot (9 manifest entries), first audit (13), finite certificate supplement (13), second audit (14, notwithstanding the earlier count of 13 in a conversation), and symmetric extension (7) were checked against their direct manifests in consolidation. Their original full ZIPs, all raw data, and the private master remain preserved outside this public snapshot. The selected original code, integer JSONs and both audit notes are included byte for byte; the full five new ZIP containers and the auditors' large raw-data and independent scripts are not uploaded in this update. The earlier 24 public archives are unchanged. See [source archive hashes](../reproduction/fejer_dyadic/SOURCE_ARCHIVES.md) and [reproduction instructions](../reproduction/fejer_dyadic/README.md).
+The original local pilot (9 manifest entries), first audit (13), finite certificate supplement (13), second audit (14; the 13 mentioned in its LEEME refers to the audited GPT package, not the audit's own manifest), and symmetric extension (7) were checked against their direct manifests in consolidation. Their original full ZIPs, all raw data, and the private master remain preserved outside this public snapshot. The selected original code, integer JSONs and both audit notes are included byte for byte; the full five new ZIP containers and the auditors' large raw-data and independent scripts are not uploaded in this update. The earlier 24 public archives are unchanged. See [source archive hashes](../reproduction/fejer_dyadic/SOURCE_ARCHIVES.md) and [reproduction instructions](../reproduction/fejer_dyadic/README.md).
 
-The separate lemniscatic factorization pilot is retained in the private research history as a negative control: 131/600 factorizations versus 357/600 for Pollard rho under their respective experimental budgets; no speed advantage, no large-integer breakthrough, and no implication from the prime-band certificate to factorization. It is not independently audited and is not included in this spectral supplement. Industrial applications remain separate.
+The separate lemniscatic factorization pilot is retained in the private research history as a negative control: 131/600 factorizations versus 357/600 for Pollard rho under their respective experimental budgets; no speed advantage, no large-integer breakthrough, and no implication from the prime-band certificate to factorization. The separate audit reproduces its results and confirms the negative conclusion; the private pilot and its audit are not included in this spectral supplement. Industrial applications remain separate.
+
+The [third audit summary](../archive/audit-notes/2026-12-03-fejer-extension-audit-summary.md) records independent review of the analytic steps, the check of Johnston's exact domain, the replay and conservative integer enclosures. The original complete combined audit ZIP is retained privately; only its Fejér findings are summarized publicly. The first constant enclosure uses integers scaled by 10^100, but its interval width for m is about 1.2e-7, not 100 decimal digits of accuracy. No change to the certified endpoint or proof is needed.
 
 ## 7. References
 
@@ -172,4 +174,4 @@ The separate lemniscatic factorization pilot is retained in the private research
 - Related literature: J. C. Lagarias, Acta Arith. 89 (1999), 217–234; P. Danesh, https://arxiv.org/abs/2611.10726 (only abstract consulted during derivation; no priority assessment).
 - External context as recorded on 3 December 2026: L. Alpöge, https://alpo.ge/remark.pdf, and M. Rubinstein, https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/. Their reported formal verification and shorter outline motivate the comparison with divisibility ramps, but neither a full human-readable proof nor the Lean code was independently checked by this project. None of the equivalences or finite bounds assumes the announced proof.
 
-The next task is structural control at unbounded scales and independent audit of the symmetric extension, rather than enlarging a finite numerical range. The genuine zeta leading constant, classical Cantor comparison and all earlier conditional hypotheses are unaffected.
+The symmetric extension has now received independent AI-assisted review. The next task is structural control at unbounded scales, rather than enlarging a finite numerical range. The genuine zeta leading constant, classical Cantor comparison and all earlier conditional hypotheses are unaffected.
