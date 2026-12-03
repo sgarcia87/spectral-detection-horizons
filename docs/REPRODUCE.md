@@ -44,3 +44,7 @@ Extract the new `archive/pilots/AIv1_Riemann_ventanas_compensadas.zip` to a temp
 ## Snapshot v0.1.6: dyadic prime criterion and finite extension
 
 The public subset in [reproduction/fejer_dyadic](../reproduction/fejer_dyadic/README.md) contains original principal Python scripts and exact integer JSONs. Use standard Python 3 without -O, and run in a disposable copy. The constant enclosure, band certificate, conditional tail and new symmetric extension are distinct checks; all have now been independently AI-audited. The ramp check is floating-point. Two verbatim audit reports and the latest Fejér audit summary are in archive/audit-notes; the full original new ZIPs and raw auditor data remain preserved in the private master and are identified by their SHA-256 values in SOURCE_ARCHIVES.md. Historical ZIPs remain byte-identical. Do not confuse the root integrity check with a replay, or finite partial-RH verification with a proof of RH.
+
+## Snapshot v0.1.7: general sampling audit
+
+The addition in [Section 8 of the Fejér supplement](FEJER_DYADIC.md) is an analytic equivalence, not a new numerical interval certificate. The independent AI-assisted audit and the byte-identical replay of the associated finite controls are recorded in [the sampling audit summary](../archive/audit-notes/2026-12-03-fejer-sampling-audit-summary.md). The original combined audit archive is retained privately; only its Fejér conclusions are summarized here. No certificate scripts or historical ZIPs changed.

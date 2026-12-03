@@ -52,3 +52,7 @@ See [FEJER_DYADIC.md](FEJER_DYADIC.md) for the audited local ordinary-prime crit
 ## Supplement v0.1.6
 
 The symmetric extension to 338560000000000000000 is now independently AI-audited; see the [audit summary](../archive/audit-notes/2026-12-03-fejer-extension-audit-summary.md). Its finite scope, published inputs and all-scale limitation remain unchanged. The separate lemniscatic factorization experiment has also received a negative-result audit and remains outside this public supplement. No proof of RH, human peer review or Lean formalization is claimed. The working manuscript v0.1 is unchanged.
+
+## Supplement v0.1.7
+
+The general sampling theorem and its subpower lower-bound variant are independently AI-audited; see [Section 8](FEJER_DYADIC.md#8-general-sampling-theorem-independently-ai-audited-v017) and the [sampling audit summary](../archive/audit-notes/2026-12-03-fejer-sampling-audit-summary.md). The analytic equivalence does not imply a computational advantage or establish the requisite lower bound. No private smooth-window proposal, duality manuscript or new unreviewed derivation is published in this update. The original paper and finite certificate remain unchanged.

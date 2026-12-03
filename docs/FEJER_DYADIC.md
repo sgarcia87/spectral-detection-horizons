@@ -1,6 +1,6 @@
 # Local dyadic prime criterion and explicit finite certificates
 
-**Repository supplement v0.1.6 · 3 December 2026.** Working research directed by Sergi Garcia Mecinas, with GPT-assisted derivations and independent Claude-assisted audits. The local criterion and the first finite certificate have been AI-audited. The symmetric-tail extension has now also passed independent AI-assisted audit. No human peer review, Lean certification, priority claim, or independent proof of RH. The original paper v0.1 is unchanged.
+**Repository supplement v0.1.7 · 3 December 2026.** Working research directed by Sergi Garcia Mecinas, with GPT-assisted derivations and independent Claude-assisted audits. The local criterion and the first finite certificate have been AI-audited. The symmetric-tail extension and the subsequent general sampling theorem have passed independent AI-assisted audit. No human peer review, Lean certification, priority claim, or independent proof of RH. The original paper v0.1 is unchanged.
 
 ## 1. Definitions and claim ledger
 
@@ -175,3 +175,24 @@ The [third audit summary](../archive/audit-notes/2026-12-03-fejer-extension-audi
 - External context as recorded on 3 December 2026: L. Alpöge, https://alpo.ge/remark.pdf, and M. Rubinstein, https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/. Their reported formal verification and shorter outline motivate the comparison with divisibility ramps, but neither a full human-readable proof nor the Lean code was independently checked by this project. None of the equivalences or finite bounds assumes the announced proof.
 
 The symmetric extension has now received independent AI-assisted review. The next task is structural control at unbounded scales, rather than enlarging a finite numerical range. The genuine zeta leading constant, classical Cantor comparison and all earlier conditional hypotheses are unaffected.
+
+## 8. General sampling theorem (independently AI-audited, v0.1.7)
+
+The fourth-power result in Section 2 remains valid, but the explicit formula removes its restriction on the exponent. Fix any k>0, and let R_n=k log n. The following are equivalent:
+
+1. RH.
+2. B(R_n)>=0 for every sufficiently large integer n.
+3. B(R_n) is bounded below eventually.
+4. For every epsilon>0 there exist C_epsilon and n_epsilon such that B(R_n)>=-C_epsilon exp(epsilon R_n) for all n>=n_epsilon.
+
+More generally, the same equivalences hold for any increasing sequence R_n tending to infinity with R_(n+1)-R_n=O(exp(-c R_n)) for some c>0. The constants may depend on the fixed sequence. This is not a statement about arbitrary sparse subsequences.
+
+Proof. The unconditional explicit formula in Section 4 gives B(R)=Z(R)+O(1) as R tends to infinity. In the critical strip, M(a)=O((1+|Im a|)^(-2)), where a=rho-1/2. For every 0<alpha<1, the zero count N(T)=O(T log(T+2)) implies sum_rho |a|^alpha |M(a)|<infinity. Let delta=sup_rho Re(a). The supremum need not be attained. For 0<=d<=1, |exp(ad)-1|<=C min(1,|a|d)<=C |a|^alpha d^alpha, uniformly in the strip. Absolute summation yields
+
+    |Z(R+d)-Z(R)| <= C_alpha exp(delta R) d^alpha.
+
+For power sampling the forward gap is k log(1+1/n)=O(exp(-R_n/k)). In the general case use the stated c. Suppose RH fails, so delta>0. Choose alpha in (0,1), then epsilon in (0,delta), and eta strictly between max(0,epsilon,delta-alpha c) and delta. Assumption 4, with this epsilon and the estimate on Z, implies B(R)>=-C exp(eta R) eventually at all real R, by taking the last sample R_n<=R and using B-Z=O(1). Since eta<delta, some zero has Re(a)>eta.
+
+The Laplace transform of B in Section 2 has meromorphic continuation to Re z>0; the real pole at 1/2 cancels, there are no positive-real poles, and M(z) has no zeros there or elsewhere in Re z>0. The chosen off-line zero therefore gives a genuine pole with Re(a)>eta. The eventually nonnegative function B(R)+C exp(eta R), corrected on a compact interval if necessary, must have real abscissa of convergence at least Re(a), by the pole and uniqueness of analytic continuation. Its abscissa is finite above by initial convergence in a right half-plane. Landau's lemma forces a singularity at that real abscissa, whereas the known continuation is analytic at every real point greater than eta. This contradiction proves 4 implies RH. Under RH the previously established positive eventual margin gives 2, which implies 3 and then 4.
+
+This argument, and the weaker sample bound in item 4, have received independent AI-assisted review; see [audit summary](../archive/audit-notes/2026-12-03-fejer-sampling-audit-summary.md). It requires analytic interpolation of the spectral expression, not an arithmetic interpolation bound across all real X. There is no claim of faster factorization, faster evaluation of an individual prime-band sum, or a proof of RH. Bibliographic priority remains to be determined. The published finite certificate is unchanged.
