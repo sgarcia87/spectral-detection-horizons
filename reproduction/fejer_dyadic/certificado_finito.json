@@ -1,0 +1,24 @@
+{
+  "scale": "1000000000000000000000000",
+  "atanh_terms": 32,
+  "prime_limit": 1517282,
+  "prime_count": 115400,
+  "X0": 758641,
+  "segments": 208513,
+  "increasing": 97980,
+  "decreasing": 110393,
+  "curvature_bound": 140,
+  "min_at_X": 3,
+  "min_B_scaled": [
+    "128650190661799198316774",
+    "128650190661799198317801"
+  ],
+  "min_other_segment_lower_scaled": "164087752249043580205421",
+  "min_other_segment_endpoints_twice_X": [
+    4,
+    5
+  ],
+  "max_endpoint_interval_width_scaled": "76957635751",
+  "all_positive": true,
+  "exact_global_min_location_certified": true
+}

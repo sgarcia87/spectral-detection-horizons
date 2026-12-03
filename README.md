@@ -1,6 +1,6 @@
 # Finite spectral observability and detection horizons
 
-**Working manuscript v0.1 · repository snapshot v0.1.4 · 2 December 2026 · not peer reviewed**
+**Working manuscript v0.1 · repository snapshot v0.1.5 · 3 December 2026 · not peer reviewed**
 
 [Read the paper (PDF)](paper/article.pdf) · [LaTeX source](paper/article.tex) · [Claims and audit status](docs/CLAIMS.md) · [Reproduction guide](docs/REPRODUCE.md)
 
@@ -25,15 +25,23 @@ For fixed target height γ > 0 and radial deviation δ, let N*(γ,δ) be the sma
 
 [Prime-based Toeplitz observers and compensated Fejér windows](docs/ARITHMETIC_SUPPLEMENT.md). The two arithmetic pilots and their independent AI-assisted audit provide finite interval-certified examples without assuming RH, an explicit negative control for uncompensated truncation, and a Fejér positivity criterion equivalent to RH. Positivity at unbounded window scales is not established. The quartet detection bound is conditional on a positive background, and the fitted exponent is not a matching lower-bound theorem. No new proof of RH is claimed.
 
+## Local dyadic prime criterion and finite certificates (v0.1.5)
+
+[Read the new mathematical supplement](docs/FEJER_DYADIC.md) and [reproduce the integer certificates](reproduction/fejer_dyadic/README.md). Two independent AI-assisted audits support the equivalence between RH and eventual nonnegativity of the ordinary-prime deficit B(log X) on the moving band X/2<p<2X, including the reduction to fourth powers and the equivalence for all X>=2. An unconditional interval certificate covers [2,758641] and locates its unique minimum at X=3. A new, not yet independently audited extension using published partial zero verification and explicit bounds covers [2,3.3856×10^20], with integer-bounded constants and no global RH assumption. The square-prime bias is unconditional; its domination of spectral oscillations at unlimited scales is not. Signed-ramp identities and negative controls clarify why a one-sided error bound does not transfer directly to a compact window. No proof of RH or competitive factorization algorithm is claimed.
+
+The public update contains the original principal scripts and integer JSONs, the two original audit reports, and a consolidated proof and provenance ledger. The full new source ZIPs and large raw audit data remain in the private continuity archive; the earlier public ZIPs and paper are unchanged.
+
 ## Scope
 
-This is not a proof of RH. It is not a method for certifying the location of unknown genuine zeros from finitely many moments. The results are conditional where indicated, do not claim uniformity in height, and do not establish an arithmetic, gravitational or physical interpretation. The analytical formulas are distinguished from the numerical experiments, which are not interval-certified. The latest statistical-gap extension is preserved as pending review, not promoted to a theorem in the manuscript. Human expert review and a complete bibliographic-priority search remain necessary.
+This is not a proof of RH. It is not a method for certifying the location of unknown genuine zeros from finitely many moments. The results are conditional where indicated, do not claim uniformity in height, and do not establish an arithmetic, gravitational or physical interpretation. The analytical formulas, interval-certified finite checks and non-certified floating-point experiments are distinguished explicitly. The latest statistical-gap extension is preserved as pending review, not promoted to a theorem in the manuscript. Human expert review and a complete bibliographic-priority search remain necessary.
 
 ## Layout
 
 - `paper/`: self-contained working manuscript in LaTeX and compiled PDF.
 - `archive/pilots/`: twelve direct original, unchanged mathematical research ZIPs; the latest compensated-window ZIP retains the arithmetic-observer and threshold-removal Julia pilots byte for byte as nested ZIPs.
 - `archive/audits/`: twelve original, unchanged independent AI-assisted audit ZIPs. Some archives contain earlier ones recursively for provenance; historical claims and precision errors remain in those originals.
+- `archive/audit-notes/`: the two verbatim December 3 audit reports (full new ZIPs retained privately).
+- `reproduction/fejer_dyadic/`: original certificate scripts, exact output JSONs and source provenance.
 - `docs/`: claim ledger, reproducibility instructions and open questions.
 - `verify.py`: standard-library integrity checks for this snapshot and every original archive's direct manifest. Optional replay of the archived exact quartet test requires SymPy.
 - `CITATION.cff`: provisional working-manuscript metadata.
