@@ -1,5 +1,7 @@
 # Finite spectral observability and detection horizons
 
+> **Project status: active research closed (4 December 2026).** This public repository is retained as a historical record: the manuscript, proofs, numerical results, reproducibility materials, audits and negative conclusions remain available. **The approach investigated here did not produce a proof of the Riemann hypothesis.** Conditional results, finite certificates and equivalence criteria do not establish unconditional positivity at unbounded scales. AI-assisted audits are not human peer review.
+
 **Working manuscript v0.1 · repository snapshot v0.4.0 · 4 December 2026 · not peer reviewed**
 
 [Read the paper (PDF)](paper/article.pdf) · [LaTeX source](paper/article.tex) · [Claims and audit status](docs/CLAIMS.md) · [Reproduction guide](docs/REPRODUCE.md)
