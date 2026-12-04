@@ -53,4 +53,8 @@ python verify.py --replay-rank
 cd paper && latexmk -pdf article.tex
 ```
 
-Research direction: Sergi Garcia Mecinas. Mathematical derivations, computations, drafting and cross-checks assisted by ChatGPT and Claude. Independent AI-assisted audits do not constitute human peer review. No license has been selected; no priority or publication claim is implied. The draft keeps earlier AIv1 work on graph zeta functions, homometry and prescribed cosmological models separate.
+Research direction: Sergi Garcia Mecinas. Mathematical derivations, computations, drafting and cross-checks assisted by ChatGPT and Claude. Independent AI-assisted audits do not constitute human peer review. No general open-source license is granted; no priority or publication claim is implied. The draft keeps earlier AIv1 work on graph zeta functions, homometry and prescribed cosmological models separate.
+
+## Copyright and reuse
+
+**All rights reserved.** See [LICENSE.md](LICENSE.md) for the rights notice, third-party and legal exceptions, and the absence of a general reuse license. Academic citation is welcome; this is a public research repository, not a grant of open-source rights.
