@@ -1,0 +1,121 @@
+{
+  "rational_bound_weighted_norm": "3/16384",
+  "rational_bound_log_derivative_correction": "783/65524",
+  "rational_prime_density_lower_ratio": "25/128",
+  "divisor_inverse_coefficients_checked": 4096,
+  "c_float": 5.645780348366596,
+  "rho": [
+    0.75,
+    3.141592653589793
+  ],
+  "F_rho_error": 1.899590238967595e-14,
+  "F_1_error": 0.0,
+  "quadrature_transform_checks": 7,
+  "max_quadrature_error": 7.875928890499488e-12,
+  "normalized_count_samples": [
+    [
+      0,
+      1.0
+    ],
+    [
+      62,
+      1.0
+    ],
+    [
+      62.75,
+      1.0
+    ],
+    [
+      63,
+      0.9999998723499346
+    ],
+    [
+      63.25,
+      0.9999997524337957
+    ],
+    [
+      64,
+      0.9999997524337957
+    ],
+    [
+      64.75,
+      0.9999997524337957
+    ],
+    [
+      65,
+      0.9999998800838611
+    ],
+    [
+      65.25,
+      1.0
+    ],
+    [
+      70,
+      1.0
+    ],
+    [
+      100,
+      1.0
+    ]
+  ],
+  "v_sample_count": 1599,
+  "v_ratio_range": [
+    0.9999674281609786,
+    1.0000336089523036
+  ],
+  "prime_density_checks": [
+    {
+      "t": 0.0625,
+      "truncated_ratio": 0.6149031229629887,
+      "tail_bound": 0.00201416015625
+    },
+    {
+      "t": 1.0,
+      "truncated_ratio": 0.7145726696353742,
+      "tail_bound": 0.00201416015625
+    },
+    {
+      "t": 10.0,
+      "truncated_ratio": 0.9961999597509015,
+      "tail_bound": 0.00201416015625
+    },
+    {
+      "t": 63.0,
+      "truncated_ratio": 0.9999688269571593,
+      "tail_bound": 0.00201416015625
+    },
+    {
+      "t": 65.0,
+      "truncated_ratio": 1.0000321626632338,
+      "tail_bound": 0.00201416015625
+    },
+    {
+      "t": 126.0,
+      "truncated_ratio": 0.9999999999922876,
+      "tail_bound": 0.00201416015625
+    },
+    {
+      "t": 130.0,
+      "truncated_ratio": 0.9999999999920428,
+      "tail_bound": 0.00201416015625
+    },
+    {
+      "t": 190.0,
+      "truncated_ratio": 1.0,
+      "tail_bound": 0.00201416015625
+    },
+    {
+      "t": 256.0,
+      "truncated_ratio": 1.0,
+      "tail_bound": 0.00201416015625
+    },
+    {
+      "t": 400.0,
+      "truncated_ratio": 1.0,
+      "tail_bound": 0.00201416015625
+    }
+  ],
+  "triangular_multiplier_abs": 0.3192243959343038,
+  "RH_assumed": false,
+  "note": "Float samples are controls; rational and analytic bounds in README prove positivity."
+}

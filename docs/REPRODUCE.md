@@ -52,3 +52,13 @@ The addition in [Section 8 of the Fejér supplement](FEJER_DYADIC.md) is an anal
 ## Snapshot v0.2.0
 
 The new [arithmetic-cancellation note](MOBIUS_CANCELLATION.md) consolidates the analytic results. It introduces no new numerical interval certificate; the existing Fejér certificate scripts and outputs are unchanged. The additional results are presented as mathematical arguments, not as fresh computational replays of the full underlying research archives.
+
+## Snapshot v0.3.0: consolidated mathematical notes
+
+Three selected original verifiers and their output JSONs are reproduced byte for byte in the directories below. Use Python 3.9+ without -O; work in isolated copies because each script writes results.json. The two standard-library controls and the NumPy control were replayed for this update, with original JSON and stdout matching. An additional independent NumPy/SciPy check of the moment argument was replayed against its original JSON; its numerical result is summarized in the rigidity note. The public selection does not include every original program or independent check.
+
+    cd reproduction/rigidity
+    python -I verify.py
+    # Compare results.json with the original tracked JSON.
+
+Repeat in reproduction/beurling. For reproduction/additive_phases install NumPy and run OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -I verify.py. Floating-point results may vary with environment; finite numerical checks do not replace the analytic arguments. The repository root SHA256SUMS covers the new notes and selected original files. The existing verifier and historical archives are unchanged. The English notes condense the three mathematical topics; they are not a verbatim copy of all earlier working documents.

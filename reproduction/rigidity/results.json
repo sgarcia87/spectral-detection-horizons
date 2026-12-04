@@ -1,0 +1,16 @@
+{
+  "rational_grid_assertions": 16610,
+  "threshold": "7/11",
+  "threshold_included": true,
+  "relative_increase_over_half": "3/11",
+  "relaxed_extremizer_U_mass": "9/11",
+  "relaxed_extremizer_V_mass": "7/22",
+  "relaxed_extremizer_moments_0_to_3": [
+    "1/2",
+    "1",
+    "0",
+    "1/6"
+  ],
+  "third_moment_integral": false,
+  "scope": "Exact moment identities only. No analytic multiplier constructed, no RH claim."
+}

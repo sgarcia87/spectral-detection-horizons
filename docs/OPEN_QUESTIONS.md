@@ -27,3 +27,7 @@ See [FEJER_DYADIC.md](FEJER_DYADIC.md). Prove an eventual, unconditional lower b
 ## Joint arithmetic cancellation (v0.2.0)
 
 For the smooth weight in [MOBIUS_CANCELLATION.md](MOBIUS_CANCELLATION.md), establish the one-sided bound E(X)<=0.15 sqrt(X) eventually on a fixed power mesh, without assuming RH. Centering, separating ranges and taking absolute values of divisor blocks do not yield this estimate; the proposed smaller dilation threshold has been disproved. The Beurling controls show that positivity, unique factorization in a free multiplicative system and the Selberg identity alone do not suffice. The relevant additional structure of ordinary integers remains to be identified. No local or pointwise additive-phase bound is established in this snapshot.
+
+## Consolidated relative rigidity and additive phases (v0.3.0)
+
+The sufficient constant 7/11 is established under the hypotheses of [UNILATERAL_RIGIDITY.md](UNILATERAL_RIGIDITY.md); it is not claimed optimal. This relative theorem does not establish absolute Weil positivity. The exact-tail proposition in [BEURLING_MODELS.md](BEURLING_MODELS.md) gives no quantitative stability estimate for approximate ordinary counting. [ADDITIVE_PHASES.md](ADDITIVE_PHASES.md) establishes the global periodic mean-square limit, not a local law or a bound at the untranslated phase. The outstanding absolute arithmetic inequality and bibliographic comparison remain open. No extension of the existing finite certificate is made.

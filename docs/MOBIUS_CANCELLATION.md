@@ -159,3 +159,7 @@ The identities, analytic counterexamples, absolute-mass barriers and the rationa
 - D. Platt and T. Trudgian, *The Riemann hypothesis is true up to 3·10^12*, Bull. Lond. Math. Soc. 53 (2021), 792–797.
 - A. M. Odlyzko, tables of zeta zero ordinates, https://www-users.cse.umn.edu/~odlyzko/zeta_tables/.
 - For the prior explicit-formula and Landau reductions, see the references in [FEJER_DYADIC.md](FEJER_DYADIC.md).
+
+## 9. Consolidated companion notes (v0.3.0)
+
+See [BEURLING_MODELS.md](BEURLING_MODELS.md) for the explicit continuous and discrete constructions, their scope, and exact-tail rigidity; [ADDITIVE_PHASES.md](ADDITIVE_PHASES.md) for the additive spectrum, full-period energy limit and local resolution barrier; and [UNILATERAL_RIGIDITY.md](UNILATERAL_RIGIDITY.md) for the distinct functional-equation and relative-divisor theorem. These notes supersede neither the assumptions of the original spectral manuscript nor the finite Fejér certificate.

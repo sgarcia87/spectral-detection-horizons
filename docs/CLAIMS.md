@@ -59,4 +59,15 @@ The general sampling theorem and its subpower lower-bound variant are independen
 
 ## Supplement v0.2.0
 
-The [arithmetic-cancellation supplement](MOBIUS_CANCELLATION.md) consolidates the independently AI-reviewed centered Möbius identities, lower bounds for separated estimates, dilation kernel, the refuted small threshold, Selberg identities and Beurling controls, and parity identities. Explicit constants for a polylogarithmic smoothing cutoff are not certified here. The threshold J_2(X)<=0.15(1-2^(-1/2))sqrt(X) is false eventually, not an open target. The original structural goal at all scales is unresolved. The paper v0.1 and the triangular finite certificate are unchanged.
+The [arithmetic-cancellation supplement](MOBIUS_CANCELLATION.md) consolidates the independently AI-reviewed centered Möbius identities, lower bounds for separated estimates, dilation kernel, the refuted small threshold, Selberg identities and Beurling controls, and parity identities. Explicit constants for a polylogarithmic smoothing cutoff are not certified here. The proposed eventual bound J_2(X)<=0.15(1-2^(-1/2))sqrt(X) fails at arbitrarily large X; it is not an open target. The original structural goal at all scales is unresolved. The paper v0.1 and the triangular finite certificate are unchanged.
+
+## Supplement v0.3.0
+
+| Result | Scope |
+|---|---|
+| [Unilateral and harmonic rigidity](UNILATERAL_RIGIDITY.md) | Analytic theorem for the specified normalized meromorphic multiplier with reflection and eventual von Mangoldt positivity; sufficient constant 7/11, including equality. Not an absolute zero-free theorem; optimality is not established. |
+| Relative Weil identity and quadratic triangular defect | Exact identity with signed relative divisor; conductor p^2 in the quadratic example, not conductor one. No absolute Weil positivity claim. |
+| [Continuous/discrete Beurling constructions](BEURLING_MODELS.md) | Positive generalized primes with off-line zeros; exact continuous count, but only asymptotically linear count after discretization. Exact ordinary discrete tail is a separate rigidity hypothesis. |
+| [Additive-phase energy](ADDITIVE_PHASES.md) | Analytic P_X/X -> C>0 for the full common period of the specified observer. Large-sieve local bound is insufficient; the local square-root RMS is numerical only. |
+
+All underlying proofs received independent AI-assisted review. The English notes are a condensed working presentation, not an additional peer review or an established priority claim. Three original verifiers and their JSONs are preserved byte for byte and replayed; no new all-scale estimate or finite certificate is claimed. Manuscript v0.1 and earlier certificates are unchanged.

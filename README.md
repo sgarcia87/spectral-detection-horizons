@@ -1,6 +1,6 @@
 # Finite spectral observability and detection horizons
 
-**Working manuscript v0.1 · repository snapshot v0.2.0 · 4 December 2026 · not peer reviewed**
+**Working manuscript v0.1 · repository snapshot v0.3.0 · 4 December 2026 · not peer reviewed**
 
 [Read the paper (PDF)](paper/article.pdf) · [LaTeX source](paper/article.tex) · [Claims and audit status](docs/CLAIMS.md) · [Reproduction guide](docs/REPRODUCE.md)
 
@@ -35,6 +35,16 @@ The public update contains the original principal scripts and integer JSONs, two
 
 [Read the mathematical supplement](docs/MOBIUS_CANCELLATION.md). The new results separate exact arithmetic compensation from estimates that would be needed for unbounded scales. They include a smooth dyadic window preserving the right-half-plane zero poles, a centered Möbius identity, obstructions to absolute estimates and separate divisor blocks, cancellation of artificial Mellin poles, and a dilation-compensated kernel. A positive trigonometric test disproves an excessively restrictive proposed threshold for that kernel. Positive continuous and discrete Beurling systems show why formal multiplicative identities, Selberg's identity and unique multiplicative factorization alone are insufficient. Two exact squarefree-parity identities distinguish cancellation that removes zero poles from cancellation that preserves them. These are mathematical reductions and limitations, not a proof of RH. The working manuscript v0.1 and the certified finite triangular range are unchanged.
 
+## Consolidated mathematical notes (v0.3.0)
+
+Three research notes develop the results independently of the original spectral-horizon manuscript:
+
+- [Unilateral rigidity and the relative Weil form](docs/UNILATERAL_RIGIDITY.md): a one-sided logarithmic-derivative budget, confinement of the relative divisor under an O(sqrt(X)) prime deficit, and sufficient rigidity for limsup D_1(X)/sqrt(X)<=7/11, including equality by three integer harmonics. The exact triangular defect detects the off-line transition of a quadratic multiplier with changed conductor. Neither arithmetic coefficient positivity nor relative Weil positivity establishes RH.
+- [Positive Beurling models and exact-tail rigidity](docs/BEURLING_MODELS.md): a continuous model with positive prime density, exact eventual continuous integer count and prescribed simple zeros at 3/4±i pi; discretization retaining the right-half-plane divisor and unique factorization; and a rigidity theorem for exact eventual ordinary discrete counting.
+- [Cancellation barriers and additive phases](docs/ADDITIVE_PHASES.md): exact rational-frequency decomposition, positive limiting normalized energy on the full common period, and the failure of general large-sieve separation on intervals of length comparable to X. The observed local RMS is not an analytic estimate for the untranslated prime residual.
+
+The underlying results received independent AI-assisted mathematical review. These condensed English presentations are working notes, with bibliographic comparison and human expert review still required. Selected original verification scripts and results are included. No proof of RH or new finite RH certificate is claimed.
+
 ## Scope
 
 This is not a proof of RH. It is not a method for certifying the location of unknown genuine zeros from finitely many moments. The results are conditional where indicated, do not claim uniformity in height, and do not establish an arithmetic, gravitational or physical interpretation. The analytical formulas, interval-certified finite checks and non-certified floating-point experiments are distinguished explicitly. The latest statistical-gap extension is preserved as pending review, not promoted to a theorem in the manuscript. Human expert review and a complete bibliographic-priority search remain necessary.
@@ -46,6 +56,7 @@ This is not a proof of RH. It is not a method for certifying the location of unk
 - `archive/audits/`: twelve original, unchanged independent AI-assisted audit ZIPs. Some archives contain earlier ones recursively for provenance; historical claims and precision errors remain in those originals.
 - `archive/audit-notes/`: two verbatim December 3 audit reports and the finite-extension and sampling audit summaries .
 - `reproduction/fejer_dyadic/`: original certificate scripts, exact output JSONs and source provenance.
+- `reproduction/{rigidity,beurling,additive_phases}/`: original selected Python verifiers and their result JSONs; see the [reproduction guide](docs/REPRODUCE.md).
 - `docs/`: claim ledger, reproducibility instructions and open questions.
 - `verify.py`: standard-library integrity checks for this snapshot and every original archive's direct manifest. Optional replay of the archived exact quartet test requires SymPy.
 - `CITATION.cff`: provisional working-manuscript metadata.
@@ -57,7 +68,7 @@ python verify.py --replay-rank
 cd paper && latexmk -pdf article.tex
 ```
 
-Research direction: Sergi Garcia Mecinas. Mathematical derivations, computations, drafting and cross-checks assisted by ChatGPT and Claude. Independent AI-assisted audits do not constitute human peer review. No general open-source license is granted; no priority or publication claim is implied. The draft keeps earlier AIv1 work on graph zeta functions, homometry and prescribed cosmological models separate.
+Research direction: Sergi Garcia Mecinas. Mathematical derivations, computations, drafting and cross-checks assisted by ChatGPT and Claude. Independent AI-assisted audits do not constitute human peer review. No general open-source license is granted; no priority or publication claim is implied. The original spectral manuscript and the later number-theoretic notes have distinct hypotheses and scopes.
 
 ## Copyright and reuse
 
