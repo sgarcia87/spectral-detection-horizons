@@ -1,4 +1,4 @@
-# Original source archive provenance (retained in private master)
+# Original source archive provenance
 
 The following hashes identify the original immutable packages. All direct manifests were checked locally against their contents. The complete ZIPs listed below are retained outside this repository; selected original files, two verbatim audit reports and a Fejér-only summary of the latest combined audit are published here instead. The hashes below are provenance, not claims that these ZIPs are present in this snapshot.
 
@@ -11,4 +11,4 @@ The following hashes identify the original immutable packages. All direct manife
 | AIv1_Fejer_extension_simetrica_2026-12-03.zip | 152793560a56d176da4daf90840375f884bd80a454a346acee028d379fb61aa5 | 7 |
 | auditoria_dixon_y_extension_simetrica.zip | 2b943f31b41d34061993cfa584562fd27ba507530d93341dc0cbfdb8456b0dfc | 8 |
 
-Only the Fejér portion of the last combined audit is summarized publicly; the complete archive is retained privately. The first two audit reports are copied unchanged in archive/audit-notes. Their references to data and scripts within the full audits retain their original meaning. See the current supplement for status and limitations. Original source code and JSON digests in the root manifest correspond exactly to their source package members; no original paper, earlier ZIP or license is changed.
+The Fejér portion of the last combined audit is summarized here. The first two audit reports are copied unchanged in archive/audit-notes. Their references to data and scripts within the full audits retain their original meaning. See the current supplement for status and limitations. Original source code and JSON digests in the root manifest correspond exactly to their source package members; no original paper, earlier ZIP or license is changed.

@@ -52,7 +52,7 @@ At w=0 the singularity cancels; a nontrivial zero of zeta produces a pole at w=r
 
     Aa/[(s-1)^2 zeta(1+(s-1)/a)] - A/(s-1) + entire(s).
 
-The poles are displaced to s=1-a+a rho. Where the full transform of E has no pole, the principal parts of U and V are opposite. For the lowest positive ordinate of a zeta zero, the displaced pole has positive ordinate smaller than that of any nontrivial zeta zero. The real part is at least 1-a/2, taking a zero with real part at least 1/2. The two-sided oscillation lemma applies to both transforms (no real pole there or farther right), yielding U,V=Omega_±(X^(1-a/2)). This uses no RH assumption. For D=floor(X/log^2 X), the corresponding unconditional conclusion for the head is unbounded oscillation of U/sqrt(X); the fixed-power argument for the tail is not a proof for that logarithmic cutoff.
+The poles are displaced to s=1-a+a rho. Where the full transform of E has no pole, the principal parts of U and V are opposite. For the lowest positive ordinate of a zeta zero, the displaced pole has positive ordinate smaller than that of any nontrivial zeta zero. The real part is at least 1-a/2, taking a zero with real part at least 1/2. The two-sided oscillation lemma applies to both transforms (no real pole there or farther right), yielding U,V=Omega_±(X^(1-a/2)). This uses no RH assumption. For D=floor(X/log^2 X), the box-convolution derivative bounds yield Fourier decay of the form exp(-c v/log^2(e+v)) for some c>0, also after changing from log u to u. Thus the quadrature error at y>=log^2 X is smaller than every inverse power of X after summing the divisors. No particular numerical c is needed. Every sufficiently large integer D is reached by the real cutoff as X varies, and the same oscillation of r(D) gives unbounded excursions of U/sqrt(X) of both signs. The fixed-power argument for the tail is not a proof for this logarithmic cutoff.
 
 These artificial singularities are introduced by the splitting procedure, not new zeros of zeta.
 
@@ -69,7 +69,7 @@ A sufficient pointwise threshold obtained by summing separate worst cases in the
 
     J_2(X) <= 0.15(1-2^(-1/2)) sqrt(X).
 
-It is false eventually. The reviewed rational certificate uses the first zeta zero ordinate gamma and a positive trigonometric polynomial with coefficients (1,3/2,3/2,1). Under RH, the corresponding coefficient of j(R)=J_2(exp R)exp(-R/2) is
+It fails at arbitrarily large X. The reviewed rational certificate uses the first zeta zero ordinate gamma and a positive trigonometric polynomial with coefficients (1,3/2,3/2,1). Under RH, the corresponding coefficient of j(R)=J_2(exp R)exp(-R/2) is
 
     c_gamma=-M_G(i gamma)(1-2^(-1/2+i gamma)).
 
@@ -81,7 +81,7 @@ Write K_lambda(u)=sum_m V_lambda(mu), with V_lambda(v)=W(v)-lambda^(-1)W(v/lambd
 
     B_r=mu(r)sum_(a|P) mu(a) H_c(ar/X).
 
-All internal cancellations are exact. Put b=sup supp(W), B=lambda b. For cutoffs z<=alpha X with alpha<B fixed, the large-prime blocks in two separated subintervals of (max(b,B/2,alpha),B), where W(u/lambda)>0, contain a single possible term. At least one of the two intervals stays a fixed positive log-distance from any center c. The ordinary prime number theorem therefore gives sum_r |B_r|>=c0 X/log X uniformly in the center. Since the signed sum J=o(X/log X) by the classical quantitative PNT, both positive and negative block masses have lower bounds of this order. A bound that treats these blocks separately cannot achieve the square-root scale. For a fixed prime set the optimized absolute mass is of order X; for the high proportional cutoffs described above, with z>BX/2 and z>bX, the optimized mass has order X/log X. The statement concerns these particular absolute or one-sided block estimators, not all methods using divisibility.
+All internal cancellations are exact. Put b=sup supp(W), B=lambda b. For cutoffs z<=alpha X with alpha<B fixed, the large-prime blocks in two separated subintervals of (max(b,B/2,alpha),B), where W(u/lambda)>0, contain a single possible term. At least one of the two intervals stays a fixed positive log-distance from any center c. The ordinary prime number theorem therefore gives sum_r |B_r|>=c0 X/log X uniformly in the center. Since the signed sum J=o(X/log X) by the classical quantitative PNT, both positive and negative block masses have lower bounds of this order. A bound that treats these blocks separately cannot achieve the square-root scale. For a fixed prime set the optimized absolute mass is of order X. For z=alpha X with max(b,B/2)<alpha<B fixed, only the block r=1 and singleton large-prime blocks remain for large X. The center minimizing the absolute mass is log c equal to the weighted mean of log(p/X), plus J divided by the total singleton weight, where the weights are W(p/(lambda X))/lambda. The first term of the objective is Lipschitz with that total weight, and the second is an absolute value centered at this minimizer. The PNT gives the exact order X/log X. The center need not be known efficiently. The statement concerns these particular absolute or one-sided block estimators, not all methods using divisibility.
 
 ## 6. Selberg's identity and continuous Beurling controls
 
