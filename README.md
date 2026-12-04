@@ -1,6 +1,6 @@
 # Finite spectral observability and detection horizons
 
-**Working manuscript v0.1 · repository snapshot v0.3.0 · 4 December 2026 · not peer reviewed**
+**Working manuscript v0.1 · repository snapshot v0.4.0 · 4 December 2026 · not peer reviewed**
 
 [Read the paper (PDF)](paper/article.pdf) · [LaTeX source](paper/article.tex) · [Claims and audit status](docs/CLAIMS.md) · [Reproduction guide](docs/REPRODUCE.md)
 
@@ -45,6 +45,14 @@ Three research notes develop the results independently of the original spectral-
 
 The underlying results received independent AI-assisted mathematical review. These condensed English presentations are working notes, with bibliographic comparison and human expert review still required. Selected original verification scripts and results are included. No proof of RH or new finite RH certificate is claimed.
 
+## Absolute Weil form and rigidity scope (v0.4.0)
+
+- [Meromorphic scope of unilateral rigidity](docs/MEROMORPHIC_SCOPE.md): the finite-pole subclass is covered by classical degree-one classification and arithmetic positivity; explicit meromorphic controls isolate missing hypotheses. The infinite-pole existence problem and optimality of the critical budget remain open.
+- [Support compression and logarithmic energy](docs/WEIL_SUPPORT_ENERGY.md): the compressed arithmetic norm is asymptotic to exp(R/2), one quarter of the scalar mass. The relative energy norm of the compensated operator is o(exp(R/2)), but this does not establish the positivity threshold of the absolute form.
+- [Divisibility graphs, transitions and fixed-period profiles](docs/WEIL_TRANSITIONS.md): exact ground-state identity, positive sparse-grid inequalities, variance and coherent-profile limits, and the positive limiting minimum for every fixed period. These restricted test spaces are not dense in the full Weil domain as the widths shrink.
+
+The underlying six studies received independent AI-assisted review. [Audit scope and provenance](docs/WEIL_AUDIT_STATUS.md) and selected verifiers distinguish analytic results from numerical controls. The original working manuscript and finite Fejer certificates are unchanged. None of these results establishes RH or a new general support certificate.
+
 ## Scope
 
 This is not a proof of RH. It is not a method for certifying the location of unknown genuine zeros from finitely many moments. The results are conditional where indicated, do not claim uniformity in height, and do not establish an arithmetic, gravitational or physical interpretation. The analytical formulas, interval-certified finite checks and non-certified floating-point experiments are distinguished explicitly. The latest statistical-gap extension is preserved as pending review, not promoted to a theorem in the manuscript. Human expert review and a complete bibliographic-priority search remain necessary.
@@ -57,7 +65,8 @@ This is not a proof of RH. It is not a method for certifying the location of unk
 - `archive/audit-notes/`: two verbatim December 3 audit reports and the finite-extension and sampling audit summaries .
 - `reproduction/fejer_dyadic/`: original certificate scripts, exact output JSONs and source provenance.
 - `reproduction/{rigidity,beurling,additive_phases}/`: original selected Python verifiers and their result JSONs; see the [reproduction guide](docs/REPRODUCE.md).
-- `docs/`: claim ledger, reproducibility instructions and open questions.
+- `reproduction/{meromorphic_scope,periodic_profiles}/`: selected reproducible controls of the degree-one filters and periodic-profile formulas.
+- `docs/`: mathematical notes, claim ledger, reproducibility instructions and open questions.
 - `verify.py`: standard-library integrity checks for this snapshot and every original archive's direct manifest. Optional replay of the archived exact quartet test requires SymPy.
 - `CITATION.cff`: provisional working-manuscript metadata.
 

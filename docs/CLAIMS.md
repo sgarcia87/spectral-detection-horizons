@@ -71,3 +71,15 @@ The [arithmetic-cancellation supplement](MOBIUS_CANCELLATION.md) consolidates th
 | [Additive-phase energy](ADDITIVE_PHASES.md) | Analytic P_X/X -> C>0 for the full common period of the specified observer. Large-sieve local bound is insufficient; the local square-root RMS is numerical only. |
 
 All underlying proofs received independent AI-assisted review. The English notes are a condensed working presentation, not an additional peer review or an established priority claim. Three original verifiers and their JSONs are preserved byte for byte and replayed; no new all-scale estimate or finite certificate is claimed. Manuscript v0.1 and earlier certificates are unchanged.
+
+## Supplement v0.4.0
+
+| Result | Scope |
+|---|---|
+| [Meromorphic scope](MEROMORPHIC_SCOPE.md) | Finite-pole deduction from existing degree-one classification; filters for finite shifted L-products and specified rational compositions; explicit controls each outside the admissible class. No nontrivial admissible finite-budget example known here. |
+| [Support compression](WEIL_SUPPORT_ENERGY.md) | Analytic norm asymptotic; finite-rank cancellation on two exponential profiles; no reduction of the L² essential norm. |
+| Relative logarithmic energy | Analytic o(exp(R/2)) bound and quantitative classical-PNT-error estimate for the compensated operator. The bound may diverge; the absolute threshold 1 is not established. A concrete high-frequency profile has a positive rational lower bound, not a universal certificate. |
+| [Divisibility and transition identity](WEIL_TRANSITIONS.md) | Exact ground-state transform and unconditional positive inequality for sufficiently narrow separated logarithmic pulses; two-note criterion remains equivalent to RH. |
+| Fixed-period profiles | Analytic positive limiting minimum ell_kappa=1-log(2pi kappa)+kappa for 0<kappa<1 and each fixed period, with exact local valuation spectra. No growing-period, full-grid or fixed-width theorem is asserted. |
+
+See [audit scope](WEIL_AUDIT_STATUS.md). The underlying results received independent AI-assisted mathematical checks; the new editorial condensation is not a new audit. Numerical eigenvalues are not interval certificates. No prior certificate or original manuscript has been changed.

@@ -62,3 +62,7 @@ Three selected original verifiers and their output JSONs are reproduced byte for
     # Compare results.json with the original tracked JSON.
 
 Repeat in reproduction/beurling. For reproduction/additive_phases install NumPy and run OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -I verify.py. Floating-point results may vary with environment; finite numerical checks do not replace the analytic arguments. The repository root SHA256SUMS covers the new notes and selected original files. The existing verifier and historical archives are unchanged. The English notes condense the three mathematical topics; they are not a verbatim copy of all earlier working documents.
+
+## Snapshot v0.4.0
+
+The [meromorphic-scope verifier](../reproduction/meromorphic_scope/README.md) and [fixed-period verifier](../reproduction/periodic_profiles/README.md) were freshly replayed. The former reproduced the original output byte for byte; the latter reproduces the original parsed results with a descriptive output key renamed. The source and review archive manifests were checked; see [review scope](WEIL_AUDIT_STATUS.md). The two public scripts and explanatory notes are a selected scientific subset, not the entire computational and review record. Run in isolated copies, as they generate results.json. The root manifest includes the added files, and the original paper, earlier numerical certificates and historical archives remain unchanged.
