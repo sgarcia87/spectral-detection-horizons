@@ -1,6 +1,6 @@
 # Finite spectral observability and detection horizons
 
-**Working manuscript v0.1 · repository snapshot v0.1.7 · 3 December 2026 · not peer reviewed**
+**Working manuscript v0.1 · repository snapshot v0.2.0 · 4 December 2026 · not peer reviewed**
 
 [Read the paper (PDF)](paper/article.pdf) · [LaTeX source](paper/article.tex) · [Claims and audit status](docs/CLAIMS.md) · [Reproduction guide](docs/REPRODUCE.md)
 
@@ -27,9 +27,13 @@ For fixed target height γ > 0 and radial deviation δ, let N*(γ,δ) be the sma
 
 ## Local dyadic prime criterion and finite certificates (v0.1.7)
 
-[Read the new mathematical supplement](docs/FEJER_DYADIC.md) and [reproduce the integer certificates](reproduction/fejer_dyadic/README.md). Two independent AI-assisted audits support the equivalence between RH and eventual nonnegativity of the ordinary-prime deficit B(log X) on the moving band X/2<p<2X, including the equivalence for all X>=2. The independently AI-audited general sampling theorem now permits X=n^k for every fixed k>0, not just fourth powers; an eventual lower bound B(k log n)>=-C_epsilon n^(k epsilon) for every epsilon>0 is sufficient. This does not reduce the cost of the individual prime-band sum. An unconditional interval certificate covers [2,758641] and locates its unique minimum at X=3. An independently AI-audited extension using published partial zero verification and explicit bounds covers [2,3.3856×10^20], with integer-bounded constants and no global RH assumption. The square-prime bias is unconditional; its domination of spectral oscillations at unlimited scales is not. Signed-ramp identities and negative controls clarify why a one-sided error bound does not transfer directly to a compact window. No proof of RH or competitive factorization algorithm is claimed.
+[Read the new mathematical supplement](docs/FEJER_DYADIC.md) and [reproduce the integer certificates](reproduction/fejer_dyadic/README.md). Two independent AI-assisted audits support the equivalence between RH and eventual nonnegativity of the ordinary-prime deficit B(log X) on the moving band X/2<p<2X, including the equivalence for all X>=2. The independently AI-audited general sampling theorem now permits X=n^k for every fixed k>0, not just fourth powers; an eventual lower bound B(k log n)>=-C_epsilon n^(k epsilon) for every epsilon>0 is sufficient. This does not reduce the cost of the individual prime-band sum. An unconditional interval certificate covers [2,758641] and locates its unique minimum at X=3. An independently AI-audited extension using published partial zero verification and explicit bounds covers [2,3.3856×10^20], with integer-bounded constants and no global RH assumption. The square-prime bias is unconditional; its domination of spectral oscillations at unlimited scales is not. Signed-ramp identities and negative controls clarify why a one-sided error bound does not transfer directly to a compact window. No proof of RH is claimed.
 
-The public update contains the original principal scripts and integer JSONs, two verbatim audit reports, summaries of the independent AI-assisted [finite-extension audit](archive/audit-notes/2026-12-03-fejer-extension-audit-summary.md) and [sampling audit](archive/audit-notes/2026-12-03-fejer-sampling-audit-summary.md), and a consolidated proof and provenance ledger. The full new source ZIPs and large raw audit data remain in the private continuity archive; the earlier public ZIPs and paper are unchanged.
+The public update contains the original principal scripts and integer JSONs, two verbatim audit reports, summaries of the independent AI-assisted [finite-extension audit](archive/audit-notes/2026-12-03-fejer-extension-audit-summary.md) and [sampling audit](archive/audit-notes/2026-12-03-fejer-sampling-audit-summary.md), and a consolidated proof and provenance ledger. The earlier public archives and paper are unchanged.
+
+## Arithmetic cancellation: Möbius, Selberg and Beurling controls
+
+[Read the mathematical supplement](docs/MOBIUS_CANCELLATION.md). The new results separate exact arithmetic compensation from estimates that would be needed for unbounded scales. They include a smooth dyadic window preserving the right-half-plane zero poles, a centered Möbius identity, obstructions to absolute estimates and separate divisor blocks, cancellation of artificial Mellin poles, and a dilation-compensated kernel. A positive trigonometric test disproves an excessively restrictive proposed threshold for that kernel. Positive continuous and discrete Beurling systems show why formal multiplicative identities, Selberg's identity and unique multiplicative factorization alone are insufficient. Two exact squarefree-parity identities distinguish cancellation that removes zero poles from cancellation that preserves them. These are mathematical reductions and limitations, not a proof of RH. The working manuscript v0.1 and the certified finite triangular range are unchanged.
 
 ## Scope
 
@@ -40,7 +44,7 @@ This is not a proof of RH. It is not a method for certifying the location of unk
 - `paper/`: self-contained working manuscript in LaTeX and compiled PDF.
 - `archive/pilots/`: twelve direct original, unchanged mathematical research ZIPs; the latest compensated-window ZIP retains the arithmetic-observer and threshold-removal Julia pilots byte for byte as nested ZIPs.
 - `archive/audits/`: twelve original, unchanged independent AI-assisted audit ZIPs. Some archives contain earlier ones recursively for provenance; historical claims and precision errors remain in those originals.
-- `archive/audit-notes/`: two verbatim December 3 audit reports and the finite-extension and sampling audit summaries (full source ZIPs retained privately).
+- `archive/audit-notes/`: two verbatim December 3 audit reports and the finite-extension and sampling audit summaries .
 - `reproduction/fejer_dyadic/`: original certificate scripts, exact output JSONs and source provenance.
 - `docs/`: claim ledger, reproducibility instructions and open questions.
 - `verify.py`: standard-library integrity checks for this snapshot and every original archive's direct manifest. Optional replay of the archived exact quartet test requires SymPy.

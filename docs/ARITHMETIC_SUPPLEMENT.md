@@ -27,7 +27,7 @@ The audit compares the arithmetic moments against an independent Euler–Maclaur
 
 - The observed logarithmic loss of precision of the fixed-center Toeplitz certificates corresponds to about 1.5, 1.0, 0.66 decimal digits per additional dimension at a=8,16,32, respectively. These are finite-regime empirical rates, not a proven asymptotic law.
 - In the sampled height range and 1≤R≤64 the positive Fejér margin was of order 0.03–0.04/R, while the separate prime/pole terms grow at scale exp(R/2)/R. These fits quantify cancellation difficulty; neither a global minimum nor an arithmetic lower-bound on computational complexity has been established.
-- The fine scan at γ=10 and δ between 0.002 and 0.2 reports a fitted window exponent 0.488. It supports the sufficient exponent 1/2 but does not establish optimality or a limit. A cutoff e^R counts integers, not exactly prime powers; the prime-power count has logarithmic corrections. This is not a direct complexity comparison with Toeplitz degree or industrial sample count.
+- The fine scan at γ=10 and δ between 0.002 and 0.2 reports a fitted window exponent 0.488. It supports the sufficient exponent 1/2 but does not establish optimality or a limit. A cutoff e^R counts integers, not exactly prime powers; the prime-power count has logarithmic corrections. This is not a direct complexity comparison with Toeplitz degree.
 
 ## Open frontier
 
@@ -36,3 +36,7 @@ Prove a structural estimate for the compensated prime sum that ensures D_R(t)≥
 ## Follow-up, snapshot v0.1.7 (3 December 2026)
 
 The [local dyadic prime criterion](FEJER_DYADIC.md) is the current continuation of this arithmetic line: RH is equivalent to nonnegativity of the local ordinary-prime deficit on all sufficiently large scales, and the new independently AI-audited general sampling theorem suffices on X=n^k for any fixed k>0, even with an eventual subpower lower bound on the deficit; see Section 8 of the supplement. The prime-square term tends unconditionally to (log 2)^2/2; the strictly positive asymptotic margin is conditional on RH. The first integer finite certificate and the global equivalence have received an independent AI-assisted audit. The subsequent symmetric finite extension to 3.3856e20, using published partial zero verification rather than global RH, has now received an independent AI-assisted audit, including analytic review and byte-for-byte replay of its integer certificate. The original statements and limits above remain unchanged. The all-scale structural estimate, not the finite numerical range, remains the objective.
+
+## Subsequent cancellation results (v0.2.0)
+
+The [arithmetic supplement](MOBIUS_CANCELLATION.md) records the current structural results and obstructions, separately from the original finite-window certificates.
