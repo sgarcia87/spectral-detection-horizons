@@ -1,12 +1,16 @@
 # Finite spectral observability and detection horizons
 
-> **Project status: active research closed (4 December 2026).** This public repository is retained as a historical record: the manuscript, proofs, numerical results, reproducibility materials, audits and negative conclusions remain available. **The approach investigated here did not produce a proof of the Riemann hypothesis.** Conditional results, finite certificates and equivalence criteria do not establish unconditional positivity at unbounded scales. AI-assisted audits are not human peer review.
+> **Project status: RH-directed research closed (4 December 2026); finite-observation supplement added 6 December.** This public repository retains the historical record: the manuscript, proofs, numerical results, reproducibility materials, audits and negative conclusions remain available. **The approach investigated here did not produce a proof of the Riemann hypothesis.** Conditional results, finite certificates and equivalence criteria do not establish unconditional positivity at unbounded scales. AI-assisted audits are not human peer review.
 
-**Working manuscript v0.1 · repository snapshot v0.4.0 · 4 December 2026 · not peer reviewed**
+**Working manuscript v0.1 · repository snapshot v0.4.1 · 6 December 2026 · not peer reviewed**
 
 [Read the paper (PDF)](paper/article.pdf) · [LaTeX source](paper/article.tex) · [Claims and audit status](docs/CLAIMS.md) · [Reproduction guide](docs/REPRODUCE.md)
 
 How many consecutive Toeplitz moments are required to distinguish a positive spectral background from one with an artificially added symmetric off-critical zero quartet? This project studies the radial detection threshold, its dependence on the background spectrum, and asymptotic laws in a discrete model motivated by the Riemann xi-function.
+
+## Finite observation error and adaptive detection (v0.4.1)
+
+[New working supplement](docs/FINITE_OBSERVATION.md) records exact finite certificate results for a synthetic quartet against all positive moment measures with free mass and bounded adversarial observation error. At gamma=1, delta=.1, epsilon=.01, the consecutive horizon is 14; the unique fixed seven-query plan among orders 0..13 is {0,1,2,3,10,11,13}. The new common-transcript proof shows that six queries cannot suffice even adaptively in the worst case. Both minima and fixed-support uniqueness are certified throughout delta in [.099999,.100001], epsilon in [.0075,.0101]. With order 14 available at the central parameters two queries suffice. Run the new rational checker with candidate regeneration: `python reproduction/finite_observation/verify.py --generate` (NumPy/SciPy; assertions enabled). The infinite-tail localization and pruning arguments remain pending review. The original manuscript, RH-directed closure, and previous deposits are unchanged.
 
 ## Main results
 

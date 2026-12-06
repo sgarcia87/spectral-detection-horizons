@@ -83,3 +83,7 @@ All underlying proofs received independent AI-assisted review. The English notes
 | Fixed-period profiles | Analytic positive limiting minimum ell_kappa=1-log(2pi kappa)+kappa for 0<kappa<1 and each fixed period, with exact local valuation spectra. No growing-period, full-grid or fixed-width theorem is asserted. |
 
 See [audit scope](WEIL_AUDIT_STATUS.md). The underlying results received independent AI-assisted mathematical checks; the new editorial condensation is not a new audit. Numerical eigenvalues are not interval certificates. No prior certificate or original manuscript has been changed.
+
+## Finite observation extension (6 December 2026)
+
+See [FINITE_OBSERVATION.md](FINITE_OBSERVATION.md) for the exact artificial-quartet error certificates, unique fixed support, new adaptive worst-case lower bound and uniform parameter box. These statements require the specified free-mass positive null and bounded adversarial error; they are not statements about genuine zeta zeros. Full external mathematical review and priority assessment are pending. The previously proposed sparse-pruning localization argument has not been independently refereed and is not promoted here.
