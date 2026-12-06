@@ -1,0 +1,1 @@
+184800 cocientes verificados con fracciones exactas; máximo 4 cargas por arista.

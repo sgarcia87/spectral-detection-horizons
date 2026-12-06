@@ -1,7 +1,7 @@
 e048c9699c106a912617ad381c9e8155b807328c66461688754d3442e4162efb  ./.gitignore
 3ee91ab65a660859fb641ca07151e9d71272b542bb30c4ccae818fb29deef4bc  ./CITATION.cff
 acdee8f5a1692e3af60ba2ba7bd90a2f7dcad5b486c255d2f6aa09eba9b2a875  ./LICENSE.md
-3d5a47dd9cb08dd6b8bdcdbb871eefaa751d282b873822e5825877d87d0350ea  ./README.md
+de35e343b4a48d360935d6178f91a705861c7c8120c9e0c0dd059d925b5033f7  ./README.md
 c29a13feb4843cfc0575fd76fedd05d4d9e4539da4bc2969834076e4420fcc61  ./archive/audit-notes/2026-12-03-fejer-certificado.md
 09a4589da3731483431cdd1bccac06e11dad9f5316b4e1a89340f6f6e2e193bf  ./archive/audit-notes/2026-12-03-fejer-extension-audit-summary.md
 21b52731057c7a02219ff9d11b577263c7fcf4440d9a695c09d3fca36eea6768  ./archive/audit-notes/2026-12-03-fejer-local-diadica.md
@@ -71,3 +71,8 @@ ac881379631c86f5c82ad55f23adecb7e2368556904db45e3e25cf4e33e7f7c8  ./reproduction
 802df8ac5b714c17b24b1df8c422b3115d9da3f4ec0e8560b2a76afe26668e13  ./reproduction/rigidity/results.json
 7083f99adae26e90b467698796be955741f2647a64cb24aa3de632ec0d8c73d5  ./reproduction/rigidity/verify.py
 bfbb6d3f1c28047a0a810c2cf2e093b65e672a7b540b05581a4f8e269ab700e1  ./verify.py
+d03073191f0990cf769c951f9bb4aa7c3a69d47beb1812decef9c2d025a437d0  ./docs/LOCAL_COMPRESSION.md
+7dfdd922098e3d70e07a4acd290f47bd110095d4a90a58f546434ac3cae70e30  ./reproduction/local_compression/edge_results.txt
+5d3a828c46c2a2e759cb055cc0d30140420fe8fe3d7807fe23c6f9a06f820d37  ./reproduction/local_compression/verify_edges.py
+1263c70115e8b2e48113db3b474aaed01cc1f928b8ae2b6fc15b2bd93d4aed04  ./reproduction/local_compression/verify_mutations.py
+e9d41f68b4c72feb9213154ee356687b919aa638b9fe04be6ebf9a2e280b5c4b  ./reproduction/local_compression/verify_pruning.py
