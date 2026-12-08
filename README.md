@@ -92,3 +92,7 @@ Research direction: Sergi Garcia Mecinas. Mathematical derivations, computations
 ## Copyright and reuse
 
 **All rights reserved.** See [LICENSE.md](LICENSE.md) for the rights notice, third-party and legal exceptions, and the absence of a general reuse license. Academic citation is welcome; this is a public research repository, not a grant of open-source rights.
+
+## Separate arithmetic research checkpoint — 8 December 2026
+
+[Zeta transport and prime-window research](https://github.com/sgarcia87/spectral-detection-horizons/tree/ee771803526bb4c22d242a75a0463aeddf888d2a/research/zeta-prime-windows-2026-12-08) is a limited reopening in an independent branch, not a reversal of the historical negative conclusion. The three conditional transport notes, reviewed Mellin reduction, 65 archived finite prime-coefficient intervals and independent 13-scale numerical window replay are available there. Missing proofs, the unavailable Odlyzko table and unrepeated Arb computation are explicitly distinguished. The unresolved goal is the uniform mean-square arithmetic cancellation estimate; no RH proof, new formal validation or Zenodo update is claimed. The historical manuscript and v0.4.2 stable snapshot are unchanged apart from this index and its checksum.
