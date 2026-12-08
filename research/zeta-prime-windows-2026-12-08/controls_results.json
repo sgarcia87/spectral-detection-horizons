@@ -1,0 +1,33 @@
+{
+  "threshold_random_models": 500,
+  "threshold_windows": 11027,
+  "rational_pruning_controls": 3000,
+  "inverse_moment_halving": [
+    2,
+    8
+  ],
+  "zero_partial_sums_numerical_only": [
+    {
+      "prefix": 1,
+      "ordinary_log_mean_partial_sum": "0.056331434067885494807626330103738665",
+      "octave_partial_sum": "0.03904597470105328156786938731275505"
+    },
+    {
+      "prefix": 5,
+      "ordinary_log_mean_partial_sum": "0.10363754754961090314337014153870525",
+      "octave_partial_sum": "0.071836073884160066240990133120984676"
+    },
+    {
+      "prefix": 10,
+      "ordinary_log_mean_partial_sum": "0.12304356857676532663089232263526414",
+      "octave_partial_sum": "0.085287302645019168754499194508172864"
+    },
+    {
+      "prefix": 20,
+      "ordinary_log_mean_partial_sum": "0.13964589261302814232158805847016444",
+      "octave_partial_sum": "0.096795156741497350658895028456081638"
+    }
+  ],
+  "conditional_Q_limsup_bound_numeric": "0.82879477836000811470199103115047312",
+  "scope": "exact combinatorial controls and numerical mpmath checks, not a replay of the missing zeros6.gz or an interval certificate"
+}

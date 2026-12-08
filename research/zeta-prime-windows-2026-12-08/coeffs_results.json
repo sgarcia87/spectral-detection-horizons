@@ -1,0 +1,54 @@
+{
+  "scope": "numerical only, mpmath differentiated zeta at real points; no Arb recreation",
+  "K": 60,
+  "precision_digits": 65,
+  "rows": [
+    {
+      "n": 0,
+      "Q": "0.49309110936876446219782620505649125815301153063",
+      "abs_difference_from_archived_midpoint": "9.7423531e-38"
+    },
+    {
+      "n": 1,
+      "Q": "-0.74552023684212162247834236746563886179326186623",
+      "abs_difference_from_archived_midpoint": "1.1995184e-35"
+    },
+    {
+      "n": 2,
+      "Q": "-0.49058807450400059952341555642201867141740068809",
+      "abs_difference_from_archived_midpoint": "7.2581379e-34"
+    },
+    {
+      "n": 3,
+      "Q": "0.21192822805560393948962391868700290767011423555",
+      "abs_difference_from_archived_midpoint": "2.8763359e-32"
+    },
+    {
+      "n": 4,
+      "Q": "0.74984693503994809683045534842341992043307429359",
+      "abs_difference_from_archived_midpoint": "8.3940165e-31"
+    },
+    {
+      "n": 5,
+      "Q": "0.414885280903162119345777322098288574782605837",
+      "abs_difference_from_archived_midpoint": "1.9230671e-29"
+    },
+    {
+      "n": 6,
+      "Q": "-0.047169419282909918225074829765364594108319754823",
+      "abs_difference_from_archived_midpoint": "3.60058e-28"
+    },
+    {
+      "n": 7,
+      "Q": "-0.1260275490581163236618221239593100419050032013",
+      "abs_difference_from_archived_midpoint": "5.6629982e-27"
+    },
+    {
+      "n": 8,
+      "Q": "-0.28038398311489525278008973435364015941538819195",
+      "abs_difference_from_archived_midpoint": "7.6322704e-26"
+    }
+  ],
+  "analytic_tail_upper_n8": "4.10835798570711e-20",
+  "elapsed_seconds": 0.3018739409999398
+}

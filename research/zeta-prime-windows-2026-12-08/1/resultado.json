@@ -1,0 +1,28 @@
+{
+  "first_zeros": 160,
+  "consecutive_edges": 159,
+  "t_end": 334.211354833,
+  "min_abs_derivative": 0.7931604333910832,
+  "max_taylor_ratio": 0.002247743730085852,
+  "max_abs_difference_of_precision_runs": 0.0,
+  "flags": [
+    {
+      "flagged": 8,
+      "adjacent_edges": 4,
+      "max_in_width17": 4
+    },
+    {
+      "flagged": 16,
+      "adjacent_edges": 5,
+      "max_in_width17": 4
+    },
+    {
+      "flagged": 32,
+      "adjacent_edges": 14,
+      "max_in_width17": 6
+    }
+  ],
+  "synthetic_isolated_pressure": 0,
+  "synthetic_clustered_pressure": 150000,
+  "exact_combinatorial_controls": 500
+}

@@ -1,0 +1,40 @@
+{
+  "prefix": 100000,
+  "pair_checks": [
+    {
+      "index": 95248,
+      "delta": 0.014701476,
+      "height": 71732.901207872,
+      "point_bound_ratio": 1.0065943043962384e-07
+    },
+    {
+      "index": 87761,
+      "delta": 0.019484628,
+      "height": 66678.075857313,
+      "point_bound_ratio": 1.312062716631714e-07
+    },
+    {
+      "index": 82552,
+      "delta": 0.020849501,
+      "height": 63137.211532887,
+      "point_bound_ratio": 1.405377038538851e-07
+    },
+    {
+      "index": 73997,
+      "delta": 0.02583928,
+      "height": 57273.661931705,
+      "point_bound_ratio": 1.4366560577839367e-07
+    },
+    {
+      "index": 44555,
+      "delta": 0.029537628,
+      "height": 36510.166385301,
+      "point_bound_ratio": 3.221381951366832e-07
+    }
+  ],
+  "synthetic_halving_ratios": [
+    2,
+    8
+  ],
+  "test_example_critical_B": "31/20"
+}
