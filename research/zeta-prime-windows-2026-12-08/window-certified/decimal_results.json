@@ -1,0 +1,25 @@
+{
+  "method": "80-digit directed Decimal operations; adjacent correctly rounded ln/sqrt; trial-division sieve; primitive differences",
+  "rows": [
+    {
+      "j": 10,
+      "segments": 393,
+      "independent_enclosures_contained": 6
+    },
+    {
+      "j": 11,
+      "segments": 720,
+      "independent_enclosures_contained": 6
+    },
+    {
+      "j": 12,
+      "segments": 1337,
+      "independent_enclosures_contained": 6
+    },
+    {
+      "j": 13,
+      "segments": 2485,
+      "independent_enclosures_contained": 6
+    }
+  ]
+}

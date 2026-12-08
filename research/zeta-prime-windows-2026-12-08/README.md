@@ -23,3 +23,7 @@ python replay_windows.py
 ```
 
 All original scripts in `1/`–`3/` retain their original manifest and instructions. Do not silently substitute synthetic zeros for the external table. The original articles' data are not redistributed. The follow-up research objective is the arithmetic cancellation estimate, rather than adding more equivalences without proof.
+
+## Follow-up — exact finite prime-window energy
+
+[Integer interval certificate and density control](window-certified/README.md): all 13 earlier octaves, 1,641,566 segments, widest energy enclosure less than 3.2e-21; all records recomputed exactly. Independent directed-Decimal/trial-division control for the first four octaves and 8,000 rational enclosure checks passed. The log-normalized finite mean is about 0.1966749002613256. An elementary independent Bernoulli model with the compensated density has diverging log-average energy almost surely; this control is not a stochastic assertion about the actual primes. The unbounded arithmetic inequality remains open. This replaces no prior mathematical result or private note.

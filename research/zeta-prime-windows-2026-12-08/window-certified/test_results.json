@@ -1,0 +1,5 @@
+{
+  "exact_rational_enclosure_checks": 8000,
+  "prime_sieve_control": 1,
+  "mutated_replay_record_rejected": 1
+}
